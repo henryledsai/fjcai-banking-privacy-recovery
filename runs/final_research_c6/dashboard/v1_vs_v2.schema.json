@@ -1,0 +1,515 @@
+{
+  "type": "object",
+  "required": [
+    "version",
+    "topic",
+    "scope",
+    "validation",
+    "outer",
+    "ci",
+    "transitions",
+    "pareto",
+    "comparability"
+  ],
+  "properties": {
+    "version": {
+      "const": "C6.1.0"
+    },
+    "topic": {
+      "const": "v1_vs_v2"
+    },
+    "scope": {
+      "const": "C4 validation, C5.2 outer, hiệu V2 trừ V1"
+    },
+    "validation": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "required": [
+          "model",
+          "config",
+          "privacy_mean",
+          "privacy_std",
+          "utility_mean",
+          "utility_std",
+          "delta_privacy_mean",
+          "delta_privacy_std",
+          "delta_utility_mean",
+          "delta_utility_std",
+          "n_seeds"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "model": {
+            "type": "string",
+            "enum": [
+              "LR",
+              "HGB"
+            ]
+          },
+          "config": {
+            "type": "string"
+          },
+          "privacy_mean": {
+            "type": "number"
+          },
+          "privacy_std": {
+            "type": "number"
+          },
+          "utility_mean": {
+            "type": "number"
+          },
+          "utility_std": {
+            "type": "number"
+          },
+          "delta_privacy_mean": {
+            "type": "number"
+          },
+          "delta_privacy_std": {
+            "type": "number"
+          },
+          "delta_utility_mean": {
+            "type": "number"
+          },
+          "delta_utility_std": {
+            "type": "number"
+          },
+          "n_seeds": {
+            "type": "integer"
+          }
+        }
+      }
+    },
+    "outer": {
+      "type": "array",
+      "minItems": 60,
+      "maxItems": 60,
+      "items": {
+        "type": "object",
+        "required": [
+          "repeat",
+          "fold",
+          "task",
+          "model",
+          "V1",
+          "V2",
+          "delta",
+          "churn",
+          "geography",
+          "pareto"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "repeat": {
+            "type": "integer"
+          },
+          "fold": {
+            "type": "integer"
+          },
+          "task": {
+            "type": "string",
+            "enum": [
+              "geography",
+              "churn"
+            ]
+          },
+          "model": {
+            "type": "string",
+            "enum": [
+              "LR",
+              "HGB"
+            ]
+          },
+          "V1": {
+            "type": "number"
+          },
+          "V2": {
+            "type": "number"
+          },
+          "delta": {
+            "type": "number"
+          },
+          "churn": {
+            "type": "number"
+          },
+          "geography": {
+            "type": "number"
+          },
+          "pareto": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "ci": {
+      "type": "array",
+      "minItems": 24,
+      "maxItems": 24,
+      "items": {
+        "type": "object",
+        "required": [
+          "task",
+          "model",
+          "metric",
+          "policy",
+          "ratio",
+          "valid",
+          "V1",
+          "V1_lo",
+          "V1_hi",
+          "V2",
+          "V2_lo",
+          "V2_hi",
+          "delta",
+          "delta_lo",
+          "delta_hi"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "task": {
+            "type": "string",
+            "enum": [
+              "geography",
+              "churn"
+            ]
+          },
+          "model": {
+            "type": "string",
+            "enum": [
+              "LR",
+              "HGB"
+            ]
+          },
+          "metric": {
+            "type": "string",
+            "enum": [
+              "auc",
+              "cost_1000"
+            ]
+          },
+          "policy": {
+            "type": "string",
+            "enum": [
+              "both",
+              "A",
+              "B"
+            ]
+          },
+          "ratio": {
+            "type": "integer"
+          },
+          "valid": {
+            "type": "integer"
+          },
+          "V1": {
+            "type": "number"
+          },
+          "V1_lo": {
+            "type": "number"
+          },
+          "V1_hi": {
+            "type": "number"
+          },
+          "V2": {
+            "type": "number"
+          },
+          "V2_lo": {
+            "type": "number"
+          },
+          "V2_hi": {
+            "type": "number"
+          },
+          "delta": {
+            "type": "number"
+          },
+          "delta_lo": {
+            "type": "number"
+          },
+          "delta_hi": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "transitions": {
+      "type": "array",
+      "minItems": 12,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "required": [
+          "model",
+          "task",
+          "policy",
+          "y0_00",
+          "y0_01",
+          "y0_10",
+          "y0_11",
+          "y1_00",
+          "y1_01",
+          "y1_10",
+          "y1_11",
+          "changed",
+          "up",
+          "down",
+          "correct_to_wrong",
+          "wrong_to_correct",
+          "delta_fp",
+          "delta_fn"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "model": {
+            "type": "string",
+            "enum": [
+              "HGB",
+              "LR"
+            ]
+          },
+          "task": {
+            "type": "string",
+            "enum": [
+              "churn",
+              "geography"
+            ]
+          },
+          "policy": {
+            "type": "string",
+            "enum": [
+              "A",
+              "B",
+              "threshold_only"
+            ]
+          },
+          "y0_00": {
+            "type": "number"
+          },
+          "y0_01": {
+            "type": "number"
+          },
+          "y0_10": {
+            "type": "number"
+          },
+          "y0_11": {
+            "type": "number"
+          },
+          "y1_00": {
+            "type": "number"
+          },
+          "y1_01": {
+            "type": "number"
+          },
+          "y1_10": {
+            "type": "number"
+          },
+          "y1_11": {
+            "type": "number"
+          },
+          "changed": {
+            "type": "number"
+          },
+          "up": {
+            "type": "number"
+          },
+          "down": {
+            "type": "number"
+          },
+          "correct_to_wrong": {
+            "type": "number"
+          },
+          "wrong_to_correct": {
+            "type": "number"
+          },
+          "delta_fp": {
+            "type": "number"
+          },
+          "delta_fn": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "pareto": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "model",
+          "favorable",
+          "tradeoff",
+          "n"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "model": {
+            "type": "string",
+            "enum": [
+              "HGB",
+              "LR"
+            ]
+          },
+          "favorable": {
+            "type": "integer"
+          },
+          "tradeoff": {
+            "type": "integer"
+          },
+          "n": {
+            "type": "integer"
+          }
+        }
+      }
+    },
+    "comparability": {
+      "type": "array",
+      "minItems": 26,
+      "maxItems": 26,
+      "items": {
+        "type": "object",
+        "required": [
+          "task",
+          "model",
+          "dataset",
+          "historical",
+          "historical_schema",
+          "historical_score",
+          "target",
+          "metric",
+          "old_bootstrap",
+          "current_split",
+          "current_fields",
+          "current_bootstrap",
+          "split_index_sha256",
+          "fold_index",
+          "historical_population",
+          "current_population",
+          "threshold",
+          "historical_bootstrap",
+          "comparison",
+          "contrast",
+          "reason",
+          "current_score",
+          "selected_stage",
+          "old_source"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "task": {
+            "type": "string",
+            "enum": [
+              "occupation",
+              "married",
+              "balance",
+              "gender",
+              "age",
+              "geography"
+            ]
+          },
+          "model": {
+            "type": "string",
+            "enum": [
+              "LR",
+              "HGB"
+            ]
+          },
+          "dataset": {
+            "type": "string"
+          },
+          "historical": {
+            "type": "string"
+          },
+          "historical_schema": {
+            "type": "string"
+          },
+          "historical_score": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "target": {
+            "type": "string",
+            "enum": [
+              "10 original NFC categories",
+              "Nominal codes 0,1,2,3",
+              "raw >= median(train)",
+              "gender = female vs male",
+              "age >= 50",
+              "origin_province = TP.HCM vs other"
+            ]
+          },
+          "metric": {
+            "type": "string",
+            "enum": [
+              "macro_f1",
+              "roc_auc"
+            ]
+          },
+          "old_bootstrap": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "current_split": {
+            "type": "string"
+          },
+          "current_fields": {
+            "type": "integer"
+          },
+          "current_bootstrap": {
+            "type": "string"
+          },
+          "split_index_sha256": {
+            "type": "string"
+          },
+          "fold_index": {
+            "type": "string"
+          },
+          "historical_population": {
+            "type": "string"
+          },
+          "current_population": {
+            "type": "string"
+          },
+          "threshold": {
+            "type": "string"
+          },
+          "historical_bootstrap": {
+            "type": "string"
+          },
+          "comparison": {
+            "type": "string",
+            "enum": [
+              "Descriptively comparable with limitations",
+              "Directly comparable",
+              "Not directly comparable"
+            ]
+          },
+          "contrast": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          },
+          "current_score": {
+            "type": "number"
+          },
+          "selected_stage": {
+            "type": "string"
+          },
+          "old_source": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false,
+  "title": "v1_vs_v2",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

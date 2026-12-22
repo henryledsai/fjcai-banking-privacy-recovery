@@ -1,0 +1,154 @@
+﻿file,sha256,characters,heading
+AGENTS.md,2a230c1c118446429050313e1bde70be5971fa878b067889a6c81f6b28e7e043,2813,# Thesis guidance for Codex
+C3_DIAGNOSTIC_PROTOCOL.md,49778817d68360ea0be1bf7674efc979bb0f14b2add5d781a9d56dc8a94228b2,4324,# C3 · Giao thức chẩn đoán đã khóa trước fit
+C4_CANDIDATE_A_PROTOCOL.md,1dc0c2140921293f45fa729d6f8a9fdf04339f2e9821edadeb046958aaf5f70f,3446,# C4 · Giao thức đánh giá Candidate A
+CODEX_START.md,59af44e3cbd6c43bb80b849ea7caa71d1e38a9c7f164cba4fcccbbe992ba0a09,680,# Bắt đầu phiên làm việc với Codex
+EXTENDED_ATTRIBUTE_B3_2_PILOT_REPORT.md,963588ff7d755de496428a4159f318f4917980f6cccebfed60a8f96340d596d0,9584,# B3.2 · Pilot đánh giá suy luận ba thuộc tính bổ sung
+EXTENDED_ATTRIBUTE_B3_2_PROTOCOL.md,7fc71ccd31be844e6c416c6de9b5439ce9096d81865ee95b8c260e2203a809cb,4892,# B3.2 · Giao thức pilot suy luận có kiểm soát
+EXTENDED_ATTRIBUTE_B3_3_OFFICIAL_REPORT.md,de1e7d3690471fd71d796ab283b9f3d28ae9a70c2a6d510dd402c38d7fece15c,15170,# B3.3 · Đánh giá test chính thức ba thuộc tính mở rộng
+EXTENDED_ATTRIBUTE_B3_3_PROPOSAL.md,20de0e7966e2c1827cace106e4bfcf8aed6bc4fd8fc13f15de8ef9382fef7d51,5071,# Đề xuất B3.3 · Thực nghiệm chính thức LR/HGB
+EXTENDED_ATTRIBUTE_B3_3_PROTOCOL.md,db14f9228cdccd6b9e80f952118e49b6f0322da27639984d3942030130eb4fae,4305,# B3.3 · Giao thức đánh giá chính thức LR/HGB
+EXTENDED_ATTRIBUTE_B3_4_1_PROTOCOL_V2.md,995bd5d5db9fca4a881ddccc281f4f463ced9f9a0e50f645965ae55b74bf7989,3514,# B3.4.1 · Giao thức bổ sung V2 trước khi fit
+EXTENDED_ATTRIBUTE_B3_4_1_RECOVERY_REPORT.md,5371f3e4c0cf93b65d8f75a177d5e65790415bf081ba76c5e846964d75672429,7322,# B3.4.1 · Phục hồi hội tụ của probe đóng băng
+EXTENDED_ATTRIBUTE_B3_4_AUDIT_REPORT.md,d7f29ba5819072377085cd449f7bd67eaa85eeeee39626291fc23f881bb5069b,1511,# Kiểm toán B3.4 · partial
+EXTENDED_ATTRIBUTE_B3_4_COMPLETE_REPORT.md,840928fe0d3a8af5df7f5cbd01422112e9770331d3c000ac81679d3268affadf,8131,"# B3.4 hoàn chỉnh · Ba thuộc tính, bốn encoder, hai pooling"
+EXTENDED_ATTRIBUTE_B3_4_OFFICIAL_REPORT.md,ae2227b79b6211694f42498947140bf632b784b94bbdca75723d66beebbc4d47,11200,# B3.4 · Suy luận ba thuộc tính bằng encoder đóng băng
+EXTENDED_ATTRIBUTE_B3_4_PROTOCOL.md,5a768f93c0772b2db2a76a1b10c64db155b747bad62f24cbd0a3127d9d4ea492,5581,# B3.4 · Giao thức chính thức trước fit probe
+EXTENDED_ATTRIBUTE_B3_4_TECHNICAL_VALIDATION.md,28f44943bdacd5d2f80578c864fd1dbc7da11fce6a423c9d4e2c3a9246d3cd6c,2461,# B3.4 · Kiểm chứng kỹ thuật
+EXTENDED_ATTRIBUTE_B3_4_TRANSFORMER_PLAN.md,65fd9f71c6954c8a4c13fdcda41b0737c8c7ab6172c163cd108ddc1e588b78d5,3118,# B3.4 · Kế hoạch Frozen Encoder + Linear Probing
+EXTENDED_ATTRIBUTE_B4_FINAL_PLAN.md,7a64c2c8c761af1756b1f6a0fd2d8ba7d88375dc544aefb3f37eb7b929cc63b2,2217,# Kế hoạch B4 · Tổng hợp bằng chứng sáu thuộc tính
+EXTENDED_ATTRIBUTE_B4_PROPOSAL.md,84fe9da9911489ab7a698da9d3cdccef601481d91cc187d41bf07a6d8cd71167,675,# Đề xuất B4 · Chờ phê duyệt
+EXTENDED_ATTRIBUTE_FEASIBILITY_REPORT.md,99303ce7bfe9308ba2ad2c40f50dcc5ccafed5eeaeb917516e12e662275bfd35,6860,# B3.1 · Tính khả thi của ba thuộc tính bổ sung
+EXTENDED_ATTRIBUTE_LEAKAGE_AUDIT.md,b72ee7964f2bfa87ab6005ce8af6c8d425a574874c22f5095b844b27e0e0019d,6852,# B3.1 · Kiểm toán rò rỉ trên train
+EXTENDED_ATTRIBUTE_PROTOCOL_PROPOSAL.md,e3716ff7861f43d3c24fb6d6e35e2176f1188938dc8863fd17141863b486d25d,9112,"# B3.1 · Đề xuất giao thức mở rộng, chưa khóa thực nghiệm"
+EXTENDED_ATTRIBUTE_RESOURCE_ESTIMATE.md,53cba4263fe131f5f023a8c43ff55d39f65ac1e01755301095b72cf5e17ae62a,4188,"# B3.1 · Dự toán tài nguyên, chưa khởi chạy"
+EXTENDED_ATTRIBUTE_STATISTICAL_PLAN.md,66a50ee73abebe00ccd2c617f91b720f47cfd2ab2e8534f4cdba3f7fa5059eb2,4369,# Kế hoạch thống kê sau B3.2
+MDEBERTA_FROZEN_PROBE_PROTOCOL.md,4e582e2ba9b34827de77480aa1ebc9fce1e614e0efb559733a900b6bd4b4d685,4067,"# mDeBERTa-v3 Base đóng băng • Giao thức 42, 43, 44"
+MDEBERTA_FROZEN_PROBE_PROTOCOL_V2.md,569869cef7b2ae4b1bf94ecbdd41a0d1bdfc90df1640194ae9eb97a18868874a,4603,"# mDeBERTa-v3 Base đóng băng • Giao thức V2 cho 42, 43, 44"
+MDEBERTA_TECHNICAL_VALIDATION.md,b5756e0703ba7e391fa36c9de012d074e6047b973f16e0758d3f1c1f9d9aa420,4970,# mDeBERTa-v3 Base • Kiểm chứng kỹ thuật trước thực nghiệm
+MONTHLY_IR_ABLATION_OFFICIAL_REPORT.md,79ad5229471b6852978d96546d680cc5dca3296b6821977715ef3858f8cf3cc2,6545,# B3.3 · Đối chứng chính thức monthly_ir
+MONTHLY_IR_ABLATION_PILOT_REPORT.md,acb927e0a8f7e8688dde3faa145ab4cb53fea6f0a25eb9d98161e4a9c534aa28,4373,# Đối chứng thăm dò · Vai trò của monthly_ir trong suy luận nhóm số dư
+MULTI_ATTRIBUTE_B1_1_PROTOCOL.md,ba9ee7f10c28d22e0e12af2f08bc5c8082d6c12e0e91932e31584d9b64706c6e,3297,# B1.1 · Giao thức khóa trước khi fit
+MULTI_ATTRIBUTE_B1_1_REPORT.md,45c8870100abb7e7e30676a25cbc2b9291eead56894624aefda7ee522da46d59,5712,# B1.1 · Suy luận có kiểm soát khi ẩn tên
+MULTI_ATTRIBUTE_B1_AUDIT.md,d3b928f6b59fc77b04ffbf90e2c6b4c6457c368c62b90ed8455e33f9bb0af5d9,11596,# B1 · Kiểm toán khả thi và rò rỉ thuộc tính
+MULTI_ATTRIBUTE_B2_OFFICIAL_REPORT.md,697b0804d4fb125975f91cffc061a2f2743235f56432572480eb12dd6b9278c3,12417,# B2 · Đánh giá chính thức suy luận giới tính và nhóm tuổi bằng LR và HGB
+MULTI_ATTRIBUTE_B2_PROTOCOL.md,93d784332ef9d1d2aa8baf4320b08372f6135b070a7f1732357c30828568bb00,3744,# B2 · Giao thức chính thức cho hai thuộc tính bổ sung
+MULTI_ATTRIBUTE_B2_PROTOCOL_PROPOSAL.md,2d59a0a4b63dcfd3efc6cf3fde4ea1fedc85ad7c8d5fdb4dadf6700c9a4f2cec,4777,# Đề xuất B2 sau B1.1 · 120 tổ hợp có kiểm soát
+MULTI_ATTRIBUTE_B3_OFFICIAL_REPORT.md,da6b515ccb7c72e97a2f3c01f62ff1b8d8f9bd9195b2cd508492f7b41744bddb,11661,# B3 · Suy luận nhiều thuộc tính bằng encoder đóng băng
+MULTI_ATTRIBUTE_B3_PROTOCOL.md,c942d9c29c25d93b1d9c90c9024ea8f5f458ad54151e392b46b0ca9ded32f6d3,3467,# B3 · Giao thức khóa trước thực nghiệm
+MULTI_ATTRIBUTE_B3_TRANSFORMER_PLAN.md,e6c1955deb0f3c0b3aef0df590180a14b123085c6acec40bdf7277bde7b1a27a,4234,# B3 · Kế hoạch đánh giá encoder đóng băng
+MULTI_ATTRIBUTE_EXPERIMENT_PROPOSAL.md,56c55d70176783532ddf8b7fd45040a8b3879e8a24f9a4fe2c483ccda315b464,6265,# Đề xuất B2 · Đánh giá suy luận nhiều thuộc tính
+MULTI_ATTRIBUTE_PROXY_AUDIT.md,c58fe1b7de1e3486ad9724356ed72f1f1c1df566d3d7b6f0728735da2493a8ec,6321,# B1.1 · Kiểm toán proxy và nguồn gốc đặc trưng
+PHOBERT_EXPERIMENT_PROTOCOL.md,42a75e069d0468f49b7410be583089938fbc64732549c5ac18729a3fe4b9d184,2167,# Giao thức cố định trước thực nghiệm PhoBERT seed 42
+PHOBERT_FROZEN_PROBE_PROTOCOL.md,bfaac21ce822471915fac80994f8a8432378c3c24e442bcce59fc85c68ba052e,2387,# Giao thức khóa trước khi chấm test · Frozen probe seed 42
+PHOBERT_OFFICIAL_SEED42_REPORT.md,be852de9a5b408945c7b4e8401061438380d763e42303384a2708f8c09fdfc44,10982,# PhoBERT và suy luận thuộc tính địa lý — thực nghiệm chính thức seed 42
+PHOBERT_PILOT.md,1b632bf345f91f7befaa64f86e0d56f7579787808017eb88e87645ddf9a93bad,4313,# PhoBERT — thử nghiệm mở rộng suy luận thuộc tính
+PHOBERT_PILOT_REPORT.md,1efaf9c7d72dcbab78079c3bf97660466adaf143d4229330e2f2bbd0517da5da,5207,# PhoBERT pilot · Kiểm tra kỹ thuật seed 42
+PHOBERT_TECHNICAL_VALIDATION.md,74524955aba2141782dd31803995abcfbf579d3f74be3f79ace7e823d4075ca2,13286,# Kiểm chứng kỹ thuật PhoBERT v2 cho suy luận địa lý
+PHOBERT_TRAINING_STABILITY_REPORT.md,6a8ed96ae020aef9796ab8fcdcb6b9f456cd219cd58ed7cbdd38bc02a24f2a57,12054,# PhoBERT · Kiểm chứng độ ổn định khi fine-tune
+PROJECT_SCOPE.md,20e78e46c69953c5354d1010f5275211c1d2fe078d4ab26bd78b6158ccf3f8fa,14936,# Phạm vi chính thức của đồ án tốt nghiệp
+README.md,d11141ba9fa3b51bcaf144018450333465e265142cdeefa874156036f6fad585,13369,# A Modular Banking Privacy Pipeline with Controlled Attribute-Inference Evaluation
+RECOVERY.md,7881132d7b339c0444ec029fb0d4eca1591e91ab1b715b14dbef5e21b22bb807,4421,# Hồ sơ phục hồi thực nghiệm FJCAI 2027
+RUNNER.md,8e9abd655808dc8cb4e1d629f8d8bbb826434b6b0f1ae0726c6e46a9f2917920,2367,# Vận hành B3.4 trên Windows
+runs/final_reconstruction/FINAL_RECONSTRUCTION.md,2458df89171433d5ea16680f0acb0c7735f4a9b2ebed494e9c604c31dd0d6182,7519,# Bản tái dựng từ bài báo
+runs/mdeberta_frozen_probe_summary/MDEBERTA_FROZEN_PROBE_THREE_SEED_REPORT.md,85e78f82cb3c930689078a2da31a88605d475b33fb2fc95b267b5e19931872cd,8983,# mDeBERTa-v3 đóng băng • Ba seed và 12 mô hình tuyến tính
+runs/mdeberta_prepare_42/model/README.md,90d5e535e04fc9ac4f39336ed33c1adc7d0136b8ce3bbe211c18a0d47b72342f,3667,---
+runs/mdeberta_research_final/MDEBERTA_COMPLETE_RESEARCH_REPORT.md,d089929826e2b6990268b228c5745676d10473b84cb6fa2310e5c89a92a8e83f,14753,# mDeBERTa-v3 Base • Suy luận địa lý từ dữ liệu ngân hàng tổng hợp
+runs/multi_attribute_b4_final/dashboard_data/data_dictionary.md,f82aa9cbc26d210872617bbbc1fcad37c836cef11b105e7c78de150a1b49e224,4105,# Dashboard · 1.0.0
+runs/multi_attribute_b4_final/reports/B4_FINAL_RESEARCH_REPORT.md,947dcc1e62fd15fbc81bb6a11782ef97defed9f8fbdedf4a32e55ec2463cd1cb,10962,# B4 · Tổng hợp nghiên cứu
+runs/multi_attribute_b4_final/reports/B4_LIMITATIONS_AND_THREATS_TO_VALIDITY.md,58fd453a9001f63732abef6bf278123aae82f2398d3b789496433298b9f37e87,3075,# B4 · Giới hạn và nguy cơ sai lệch
+runs/multi_attribute_b4_final/reports/B4_PAPER_VS_THESIS_COMPARISON.md,5598425b2ebe2eb6d46890fe9b2b53b0a9e8ef2f7f04b2d08f93b122af27f535,2768,# B4 · Đối chiếu bài báo và đồ án
+runs/multi_attribute_b4_final/reports/B4_PRIVACY_UTILITY_ANALYSIS_PLAN.md,37a95344902e4f974820f414a677bebd9a2d9de10630550aa825c540dcf2b328,2242,# B4 · Kế hoạch phân tích quyền riêng tư và hữu dụng
+runs/multi_attribute_b4_final/reports/B4_RESEARCH_QUESTIONS_AND_FINDINGS.md,0c2abc9fec76069d49bd8f8434869340aa49f8cd0000b4e4c6500a4dfee4267a,9407,# B4 · Sáu câu hỏi nghiên cứu
+runs/multi_attribute_b4_final/reports/B4_SCIENTIFIC_AUDIT_REPORT.md,b626d6c31467bde85d51f8e04ca16e1549be7a70794a9a0e60f852b7a08170a7,6468,# B4 · Kiểm toán khoa học
+runs/multi_attribute_b4_final/reports/B4_THESIS_SCIENTIFIC_CONTRIBUTIONS.md,eb18044d7571113b7030f41faa6f7055540a2700b5261fb9785a8e75c66d976a,1982,# B4 · Đóng góp khoa học tiềm năng
+runs/multi_attribute_b4_final/statistics/statistical_limitations.md,71b8124a43ad3127a455210dcbf3ebfe42337f3381ba94f4bde6676cd91e3748,1312,# Giới hạn thống kê
+runs/phobert_diagnostics_seed42/PHOBERT_LEARNING_DIAGNOSTICS.md,90da7a6ac1e7fa78b7d79deb6671a65aeb4fc76905a98012315f7447866d9a24,17258,# PhoBERT có học được tín hiệu địa lý? Phân tích seed 42
+runs/phobert_frozen_probe_seed42/PHOBERT_FROZEN_PROBE_REPORT.md,e41b14794ee5b5f50f3f6795009d9e09fcd0c77d8248977b1abfe41c0c8dafd4,12233,# PhoBERT đóng băng và thăm dò tuyến tính · Seed 42
+runs/phobert_frozen_probe_summary/PHOBERT_FROZEN_PROBE_THREE_SEED_REPORT.md,00caedd5a8f1ca29ed8f9b859f46c3344af0067942ad9ef84762a015395ba117,6935,# PhoBERT đóng băng và thăm dò tuyến tính trên ba seed
+runs/phobert_official_summary/interpretation.md,fb67f2909eec23ff592ca76dae790606c53b6b4565723f7f5ad8172ff5702d5f,3215,## Kết luận nghiên cứu
+runs/phobert_official_summary/PHOBERT_OFFICIAL_SEED43_REPORT.md,d39d8b451df8d0f7a3eb9a54cf5e7bbe1ee9f7cc4d9408b5fb4bafae0602efc5,4483,# PhoBERT chính thức · Seed 43
+runs/phobert_official_summary/PHOBERT_OFFICIAL_SEED44_REPORT.md,3a948ad4c4a3202cb3289d09e5f6d29381e7e9820e8193babe5566676c935c60,4488,# PhoBERT chính thức · Seed 44
+runs/phobert_official_summary/PHOBERT_THREE_SEED_FINAL_REPORT.md,a9dd5061186b28b28f9d602e6374f6b13ac419c1de6e0333c5750ed5d98b5874,11681,# PhoBERT · Kết quả địa lý trên ba seed
+runs/phobert_official_summary/RUNNER.md,5f778edde56b95cfdda35a1791ced32d1391314c9e7d595f0bed9dd3adf5cbf1,1645,# Theo dõi và khôi phục trên Windows
+runs/phobert_research_final/PHOBERT_COMPLETE_RESEARCH_REPORT.md,68ed042c36f76394294bc49801afa7375a3b8d660eff7fed2a0683984f74f05e,14766,# Suy luận thuộc tính địa lý từ dữ liệu ngân hàng tổng hợp bằng PhoBERT
+runs/phobert_smoke_42_retry1/PHOBERT_PILOT_REPORT.md,fe4f3ab42681266d424bdb48291d9c1288efb3264c833a848cd8621780445d45,4281,# PhoBERT smoke test · Seed 42 · Retry 1
+runs/privacy_candidate_a_c4/reports/C4_CANDIDATE_A_PROTOCOL.md,1dc0c2140921293f45fa729d6f8a9fdf04339f2e9821edadeb046958aaf5f70f,3446,# C4 · Giao thức đánh giá Candidate A
+runs/privacy_candidate_a_c4/reports/C4_CANDIDATE_A_VALIDATION_REPORT.md,261c563bf0749aebe47ced60ea8f3e939b7a6ad152618ec0c8ea79f3bdee1080,5155,# C4 · Kết quả validation
+runs/privacy_candidate_a_c4/reports/C4_G1_G2_INTERACTION_ANALYSIS.md,9dd03eb7a1665fd026dd0f131c90c8e7598635f7a634e70b915f4146d03ebc3e,4435,# C4 · Tương tác G1 và G2
+runs/privacy_candidate_a_c4/reports/C4_PIPELINE_V2_ARCHITECTURE.md,4222f79cb89e55c3ec121f24bb2ad890fd973c351f03d8aabc7e23e3a390fade,4024,# C4 · Kiến trúc Candidate A
+runs/privacy_candidate_a_c4/reports/C4_PRIVACY_UTILITY_COMPARISON.md,203a05051c78344a97081be170a58ecbdd8d6e7fcd90b0c0f6a153970db7a4e9,4952,# C4 · Quyền riêng tư và hữu dụng
+runs/privacy_candidate_a_c4/reports/C4_SCIENTIFIC_AUDIT_REPORT.md,52de80aa3dad6870f1eecd1f4e750cd9f3daa4b1b66002ca5b70be81d8ee9317,4059,# C4 · Kiểm toán khoa học
+runs/privacy_candidate_a_c4/reports/C5_CONFIRMATION_PLAN.md,156a706cfa59d46fe01df6bbdde5755802a4465967d19482476e8010f431f658,3329,# C4 · Kế hoạch xác nhận C5
+runs/privacy_candidate_a_c4/REVIEW.md,e33ff2e939438d49fb0b0c66d1ebdebf1f05da4f18effe6a6843c268574f5b45,725,# Hồ sơ C4
+runs/privacy_diagnostics_c3/C3_DIAGNOSTIC_PROTOCOL.md,49778817d68360ea0be1bf7674efc979bb0f14b2add5d781a9d56dc8a94228b2,4324,# C3 · Giao thức chẩn đoán đã khóa trước fit
+runs/privacy_diagnostics_c3/reports/C3_FEATURE_NECESSITY_REPORT.md,6f1eacde57ef0cb436cf9a59f948ed8a14d2d1f4a1bb6b6464bf822789a7060b,6356,# Nhu cầu phát hành từng trường
+runs/privacy_diagnostics_c3/reports/C3_GROUP_ABLATION_REPORT.md,75f8cead5efaeec567081cb5887d28481b2d10d15d6ec83eabe06bd24b21685c,6684,# Ảnh hưởng khi bỏ từng nhóm
+runs/privacy_diagnostics_c3/reports/C3_PIPELINE_V2_PROPOSAL.md,5d4845d2225aff189e6229e3ccfb02b9bc6679e84e6a54df354c8fa73eead1dd,3600,# Đề xuất Pipeline V2
+runs/privacy_diagnostics_c3/reports/C3_RESIDUAL_PRIVACY_DIAGNOSTICS.md,89a667e899085ec35b4178fbae09c482e52dcd4e60bd25df2c50f72630f99a59,3206,# Tín hiệu tuổi và số dư còn lại
+runs/privacy_diagnostics_c3/reports/C3_SCIENTIFIC_AUDIT.md,4c9525eaf3c3415c603cab6324bb56ae3ccd5efd503e8d70aec4e28f9e6658c4,5207,# Kiểm toán khoa học C3
+runs/privacy_diagnostics_c3/reports/C3_TOKEN_LINKABILITY_REPORT.md,cb08d337631d18a83d956f5fea44be2781d06695693e888dff6fc30e39cb0acc,3569,# Khả năng liên kết token
+runs/privacy_diagnostics_c3/reports/C4_CONTROLLED_EXPERIMENT_PLAN.md,c5018cbc322066295167e4e74b10767ff9b2dc0e3b2577a5cc141b48b462e2b2,2942,# Kế hoạch kiểm soát C4 và C5
+runs/privacy_diagnostics_c3/REVIEW.md,35f8fa3aa0a06516350973e719e2ce808319ae2408cb097b13b298e8def53929,627,# Đánh giá C3
+runs/privacy_readiness_c5_1/README.md,4dbb8e02304d3c9aa0e63ea0694774c8699bbd3d1d44e8a59da5f3d23dae0f93,1028,# Hồ sơ rà soát C5.1
+runs/privacy_readiness_c5_1/reports/C5_1_CONFIRMATION_READINESS_AUDIT.md,8f0b9d469a284f8ba87473907fa51e9aa4a168135d37d3247c33bc8fd18cfd00,4486,# Điều kiện xác nhận Candidate A
+runs/privacy_readiness_c5_1/reports/C5_1_DATA_INDEPENDENCE_AUDIT.md,b9d8a8e52288054415e5d102f0331edc7cadb6d224bcdef92fe1d7f57e4d3e5f,4576,# Tính độc lập của dữ liệu
+runs/privacy_readiness_c5_1/reports/C5_1_OPERATIONAL_COST_ANALYSIS_PLAN.md,52269f43013904fc76f025be14165b16aa954ddc19c753cfa5a0c053944d88ae,3869,# Độ nhạy với chi phí sai số
+runs/privacy_readiness_c5_1/reports/C5_1_PRIVACY_UTILITY_STATISTICAL_PLAN.md,f807420ac4e876eb4f0b4fcad20df72c525741f3b36d30c269b005389faf2c97,5985,# Kế hoạch thống kê Privacy–Utility
+runs/privacy_readiness_c5_1/reports/C5_1_RESIDUAL_PRIVACY_EXTENSION_PLAN.md,9b9204f24e0723cafbf6698f67848c9bfd8b80cbb985799def4c4a0eb3d5bbe0,5301,# Rủi ro còn lại trên sáu thuộc tính
+runs/privacy_readiness_c5_1/reports/C5_1_RESOURCE_ESTIMATE.md,a229b1c8fe841387676ee9a8cf22c0956e93bb2af55392476434947cac643e03,4864,# Dự toán tài nguyên
+runs/privacy_readiness_c5_1/reports/C5_1_ROBUSTNESS_PROTOCOL_PROPOSAL.md,edfa007bed1170dd8d198d5011c15ac1c889527aac44a8e81caf3a392f84ab37,4760,# Giao thức đánh giá độ bền nội bộ
+runs/privacy_readiness_c5_1/reports/C5_1_TEMPORAL_LEAKAGE_AUDIT.md,ffe22ec49f8df280277905c35c4eca4e5aace9c606d4e20473b506206d3e93ac,4154,# Rò rỉ thông tin theo thời gian
+runs/privacy_readiness_c5_1/reports/C5_2_EXECUTION_PROPOSAL.md,fc433821c3279e42189607b098d24193b789c93402619e427c69ee9e10d67a27,3046,# Đề xuất thực hiện C5.2
+runs/privacy_residual_c5_3/private/before_PROJECT_SCOPE.md,ba6dbb86629736579d50cbd0c341f3bfa696d82e530958ce2fb0e3bf6a5fe9e7,14181,# Phạm vi chính thức của đồ án tốt nghiệp
+runs/privacy_residual_c5_3/private/before_README.md,946e2d633d78b6ed859ff4adcc57e5ddc376f91fde2e87a13c6ee5624ca75c47,12614,# A Modular Banking Privacy Pipeline with Controlled Attribute-Inference Evaluation
+runs/privacy_residual_c5_3/private/before_THESIS_ROADMAP.md,bcaf6dc94e302735120e25d072fa87cc1306d3a2e90d52f551f0164cb2856073,9967,# Lộ trình hoàn thiện đồ án tốt nghiệp
+runs/privacy_residual_c5_3/READ_ME.md,da4bbb416b9419b60b1c168779a69eb3f045ee107a63061722812321eec0a44e,1376,# Hồ sơ C5.3 · Hướng dẫn đọc
+runs/privacy_residual_c5_3/reports/C5_3_CONTROLLED_INFERENCE_REPORT.md,59a42c06258bed9a241141e4e0ce1466cdf5cea33a38f27aa486d3098e19b8cc,7106,# C5.3 · Suy luận sau khi chặn nguồn đích
+runs/privacy_residual_c5_3/reports/C5_3_DIRECT_BALANCE_EXPOSURE_REPORT.md,c381e48be9046b016475804c17d17b74f4737eaeae1382fdd826897382ef1214,4053,# C5.3 · Số dư còn hiện diện trong bản phát hành
+runs/privacy_residual_c5_3/reports/C5_3_LIMITATIONS.md,3f70e35d333545cf3e24a58654d15ef490ec597413dbe557de84fa5726d8c4e9,1529,# C5.3 · Giới hạn diễn giải
+runs/privacy_residual_c5_3/reports/C5_3_PROXY_AND_LEAKAGE_AUDIT.md,4088c1bb16e5284e992531f49580f5884638830e07a0698bad4acb05d4a0cf53,2741,# C5.3 · Kiểm tra đường rò và proxy
+runs/privacy_residual_c5_3/reports/C5_3_RESIDUAL_PRIVACY_PROTOCOL.md,7dd6698bdbac950493ed0dcab634cbb5aa26e93fbc50760d7c0aa33319bdaf8b,4721,# C5.3 · Giao thức đánh giá rủi ro còn lại
+runs/privacy_residual_c5_3/reports/C5_3_RESIDUAL_PRIVACY_REPORT.md,ba7c44251aa8c4d15d3fa9f27f32fad4899b3774738815c1e72a95d2e041b7fa,2644,# C5.3 · Rủi ro còn lại của Candidate A
+runs/privacy_residual_c5_3/reports/C5_3_STATISTICAL_AUDIT.md,ed3fdba11a33ee058341eaf189251abd354216a83dc8919ddcf6d55a7a39f6e5,4066,# C5.3 · Kiểm toán và độ bất định
+runs/privacy_residual_c5_3/reports/C5_3_V1_V2_COMPARABILITY_REPORT.md,87711570240aba37710c4951a4bd62123182dd88fda77eef919bae31e386bee0,1903,# C5.3 · Điều kiện đối chiếu V1 và V2
+runs/privacy_residual_c5_3/reports/C6_FINAL_RESEARCH_SYNTHESIS_PLAN.md,7c29589a95721943ea4c6dd60825e1cbbcc90e89949cea1f52a8e66c02fffaef,1300,# C6 · Kế hoạch tổng hợp nghiên cứu cuối
+runs/privacy_robustness_c5_2/private/before_PROJECT_SCOPE.md,c95990971e1fd76764f2410476a9d31c93a07a9ae61644db3d0a4ec1ea82c8e4,13601,# Phạm vi chính thức của đồ án tốt nghiệp
+runs/privacy_robustness_c5_2/private/before_README.md,b4095e991a99d352191da2083725706e94dce5f399c2968acb0d5eb6a1225eda,11661,# A Modular Banking Privacy Pipeline with Controlled Attribute-Inference Evaluation
+runs/privacy_robustness_c5_2/private/before_THESIS_ROADMAP.md,f1d4ec60b843aa705c3855eb7c3b2f902adb2cdf197b923dd01c56adcf85dc58,9387,# Lộ trình hoàn thiện đồ án tốt nghiệp
+runs/privacy_robustness_c5_2/READ_ME.md,0d4c55c435f9807401fda8f8fc2071de4c11e9ad051662e323cea0fbeba04fdf,1574,# C5.2 · Hướng dẫn đọc hồ sơ
+runs/privacy_robustness_c5_2/reports/C5_2_INTERNAL_ROBUSTNESS_PROTOCOL.md,8c0c71e614f9428441824ae5063a9b11737d847c5c0657952e0348aa0b11aa49,5028,# C5.2 · Giao thức đánh giá độ bền nội bộ
+runs/privacy_robustness_c5_2/reports/C5_2_INTERNAL_ROBUSTNESS_REPORT.md,c195330a110d7a96871e2543fc117b690f70986691a252ffae7932a9a070d968,2727,# C5.2 · Độ bền nội bộ của Candidate A
+runs/privacy_robustness_c5_2/reports/C5_2_LIMITATIONS.md,a528b6afc5cc8ffae4ef8f2300bef5e3e63e4ace80713a3724db434e905a5a64,1537,# C5.2 · Phạm vi suy luận
+runs/privacy_robustness_c5_2/reports/C5_2_OPERATIONAL_COST_REPORT.md,f06bfa1fd9db3966c92f0df04bf1272ee1cbae24cf2526edd5f7677cc1ce99a0,3571,# C5.2 · Độ nhạy chi phí churn
+runs/privacy_robustness_c5_2/reports/C5_2_PRIVACY_UTILITY_REPORT.md,910453f8bab22242592c3b66cc4cd7657a0fd41b8641930c5d17bece2afb9351,4082,# C5.2 · Suy luận địa lý và hữu dụng hồi cứu
+runs/privacy_robustness_c5_2/reports/C5_2_STATISTICAL_AUDIT.md,026e5eac86a3953de8b783cd9a6ab3a066ede5119628ee9f0e2b2dd6cb24b138,3810,# C5.2 · Kiểm toán thống kê và tái lập
+runs/privacy_robustness_c5_2/reports/C5_2_THRESHOLD_AND_DECISION_REPORT.md,6227863b704a085279e17d02cc782ad88981ab98d04c286cbaf4e59d1d967bb7,4040,# C5.2 · Từ xác suất đến quyết định
+runs/privacy_robustness_c5_2/reports/C5_3_RESIDUAL_PRIVACY_EXECUTION_PROPOSAL.md,d0cb9cc854d88eff093100c10983f4b51c81c05fedec2268811efed27826f037,2398,# C5.3 · Đề xuất đo rủi ro còn lại
+runs/privacy_utility_c1_c2/reports/C1_PRIVACY_UTILITY_REPORT.md,2f3eacab8a939d3982a8651b64fc04b0224b45043a1e9609ab376b393da97226,8000,# Quyền riêng tư và hữu dụng hồi cứu
+runs/privacy_utility_c1_c2/reports/C2_PROTECTION_COMPONENT_ANALYSIS.md,959fb527ba99993a3f6963fd16e02762b40df0c1490418eaf2b4ffe3db8faf4f,5674,# Đóng góp của các thành phần bảo vệ
+runs/privacy_utility_c1_c2/reports/C2_RESIDUAL_PRIVACY_RISK_CONTEXT.md,607733c9f27161baf6e4f518e5a5eac873301e16dc5252a0d1606e96d4ddfbe4,4266,# Bối cảnh rủi ro suy luận còn lại
+runs/privacy_utility_c1_c2/reports/C2_SCIENTIFIC_LIMITATIONS.md,6b3f6148fe8f087f5f3a9e887b3eaf9c2db5f220e443869caf0189ff7944ad85,3568,# Giới hạn khoa học
+runs/privacy_utility_c1_c2/reports/C3_DIAGNOSTIC_AND_IMPROVEMENT_PROPOSAL.md,f16b02f42dd161219f047512e8ab5987b961d738352903a3f68e2034bd013288,3075,# Đề xuất chẩn đoán và cải tiến
+runs/privacy_utility_c1_c2/REVIEW.md,9c2db8bbefc1e898ac1cdf1168fb9ea65e2f5f42da90c49e9d65d1c08cfe1eb5,741,# Hồ sơ đánh giá C1–C2
+runs/reconstruction_check_080615/paper_audit/README.md,bfd5079d029242e29f6cdebef081fba18856fc740429bf7c17d3a759fee6cb8a,5772,# Đối chiếu giao thức với FINAL_NCKH_FJCAI2027.docx
+runs/reconstruction_check_080615/paper_audit/reconstruction_protocol.md,9d9e3dff1d2c95cc2b1b956b5224a4a9982edcf5989ff9e3763b5f6bcc16d7d7,11085,# Giao thức tái dựng thực nghiệm FJCAI 2027
+runs/reconstruction_check_080615/README.md,713d696fae0adc3b2ee2f6dad2e6c9e4379e44df3010dd4b2c46cbef5cb46a68,3992,# Kiểm chứng các giả thuyết tái dựng
+runs/transformer_comparison_final/TRANSFORMER_COMPARISON_FINAL_REPORT.md,b539ed4e090f2c33f7f15497a7ed9a5b7b77d551c6df7987921848789959ca53,14663,# Suy luận thuộc tính địa lý trên dữ liệu ngân hàng tổng hợp
+runs/videberta_frozen_probe_summary/VIDEBERTA_FROZEN_PROBE_THREE_SEED_REPORT.md,cfb87d91b3924bfbdee845e4387709fab991af40cc6f2b368a74d6ce517be0ca,8123,# ViDeBERTa đóng băng • Ba seed và 12 mô hình tuyến tính
+runs/videberta_research_final/VIDEBERTA_COMPLETE_RESEARCH_REPORT.md,9bfb95379cc926181224e5dbcef89095beea5d3f7d415260d58ef39cc103661b,12509,# ViDeBERTa và khả năng suy luận địa lý từ dữ liệu ngân hàng tổng hợp
+runs/xlmr_frozen_probe_summary/XLMR_FROZEN_PROBE_THREE_SEED_REPORT.md,923c30610150a565be26c8a3ad5df518e242ee48b3ab0cb730c48e510a46dcc4,8355,# XLM-R đóng băng • Ba seed và 12 mô hình tuyến tính
+runs/xlmr_prepare_42/model/README.md,bec9f2cd81f7396a64ee474145117d81139906443a21480cbe4993c97cb499aa,5238,---
+runs/xlmr_research_final/XLMR_COMPLETE_RESEARCH_REPORT.md,03e0dc66b17dcc30eb211a85351f5e464991904f1e9d04f691379ffae84077b5,13749,# XLM-R Base • Suy luận địa lý từ dữ liệu ngân hàng tổng hợp
+THESIS_PROJECT_ASSESSMENT.md,98bfe1a59b91e41e4935659ee888d497b2ed99a78ff97b62f2654151cc4fd4d3,26885,# Đánh giá dự án tái dựng pipeline bảo vệ quyền riêng tư dữ liệu ngân hàng
+THESIS_ROADMAP.md,2b904cc5a54974cd825165c3ef73fbfd181348a66d7241850baf593b6fb67a66,10722,# Lộ trình hoàn thiện đồ án tốt nghiệp
+TRANSFORMER_COMPARISON_PROTOCOL.md,57e4d20bb50a0dab21148ff1ee554e1b738673240c7ceeff3f6f1397c4828e38,5346,# Giao thức đề xuất cho bốn encoder đóng băng
+VIDEBERTA_FINAL_DIAGNOSTICS_REPORT.md,d59ae5a15adc8b04eecc3945ca0c47ae3d2f6e8067fc4ee4a2364378959bf797,6237,# ViDeBERTa · Kết thúc chẩn đoán fine-tuning trên 16 dòng train
+VIDEBERTA_FROZEN_PROBE_PROTOCOL.md,b6d41a324ed6aefd7afc8bf948ef6fff0d1f69695e27eae0e5de41d97601dec4,2459,# ViDeBERTa đóng băng · Giao thức seed 42
+VIDEBERTA_FROZEN_PROBE_REPORT.md,ef7765d79acc61206ff39e705ed0084d7e3ca4e8da09d99083aae0dd913b6845,12475,# ViDeBERTa đóng băng và Logistic Regression · Seed 42
+VIDEBERTA_PILOT_PROTOCOL.md,cada1b0333fbea7a123fa28865725400d711f27e009f3b7c8b55495dc6544099,2232,# ViDeBERTa Base · Kiểm chứng kỹ thuật seed 42
+VIDEBERTA_STABILITY_PROTOCOL.md,101ae3030a23bd4e3c0384a83c6e5d8cf0a80893ea25d92d6048dcc093566dbd,2648,# ViDeBERTa Base · Chẩn đoán độ ổn định · Seed 42
+VIDEBERTA_TECHNICAL_VALIDATION.md,50c9f36972b5c831a30fc5e98df4764919e5e5e7e0e9a92cd2e61b330b4b51b0,15538,# ViDeBERTa Base · Kiểm chứng tích hợp kỹ thuật seed 42
+VIDEBERTA_TRAINING_STABILITY_REPORT.md,5357ef957953233a16e9988ab0259b1e51607c162f913dce1bf92f9cbb442064,13190,# ViDeBERTa Base · Chẩn đoán độ ổn định huấn luyện
+XLMR_FROZEN_PROBE_PROTOCOL.md,087a2b5659caa7bce1d482ccf1bbff16d9fc90d51753b4a38c18e1fc82a3d533,3453,"# XLM-R Base đóng băng • Giao thức 42, 43, 44"
+XLMR_TECHNICAL_VALIDATION.md,a0ad40cfe6eb13d1e49c7ee63f61546d018615800badca3c0614eec72043bf2f,3856,# XLM-R Base • Kiểm chứng kỹ thuật trước thực nghiệm

@@ -1,0 +1,3 @@
+# Đề xuất B4 · Chờ phê duyệt
+
+Hiện có 350/360 lượt chính và 12 lượt phụ riêng. Ưu tiên xem xét riêng các lượt không hội tụ bằng hồ sơ thất bại, không lấy điểm test làm tiêu chí. Mọi thay đổi max_iter cần phê duyệt và giao thức phiên bản mới. Chỉ tổng hợp ma trận đầy đủ khi 144 probe B3.4 đã qua kiểm toán. Kiểm tra hash, khóa duy nhất và nguồn chỉ số của sáu đích × mười phương pháp × hai điều kiện × ba seed. Tách pilot, churn và ablation. Dùng bảng riêng cho Macro F1 và ROC-AUC, phân tích theo lớp, pooling, seed và đối chứng cùng schema. Ghi số bootstrap lịch sử khác nhau, giao mẫu và giới hạn so sánh hậu nghiệm. Không lựa chọn cấu hình theo test. B4 chưa triển khai.

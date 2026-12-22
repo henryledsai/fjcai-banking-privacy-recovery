@@ -1,0 +1,102 @@
+{
+  "type": "object",
+  "required": [
+    "version",
+    "topic",
+    "scope",
+    "cost"
+  ],
+  "properties": {
+    "version": {
+      "const": "C6.1.0"
+    },
+    "topic": {
+      "const": "operational_cost"
+    },
+    "scope": {
+      "const": "Churn hồi cứu, FP = 1, A ngưỡng riêng, B ngưỡng V1"
+    },
+    "cost": {
+      "type": "array",
+      "minItems": 20,
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "required": [
+          "model",
+          "policy",
+          "ratio",
+          "V1",
+          "V2",
+          "delta",
+          "V1_1000",
+          "V2_1000",
+          "delta_1000",
+          "lo",
+          "hi",
+          "reduced",
+          "fraction",
+          "break_even"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "model": {
+            "type": "string",
+            "enum": [
+              "HGB",
+              "LR"
+            ]
+          },
+          "policy": {
+            "type": "string",
+            "enum": [
+              "A",
+              "B"
+            ]
+          },
+          "ratio": {
+            "type": "integer"
+          },
+          "V1": {
+            "type": "number"
+          },
+          "V2": {
+            "type": "number"
+          },
+          "delta": {
+            "type": "number"
+          },
+          "V1_1000": {
+            "type": "number"
+          },
+          "V2_1000": {
+            "type": "number"
+          },
+          "delta_1000": {
+            "type": "number"
+          },
+          "lo": {
+            "type": "number"
+          },
+          "hi": {
+            "type": "number"
+          },
+          "reduced": {
+            "type": "integer"
+          },
+          "fraction": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "break_even": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false,
+  "title": "operational_cost",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

@@ -1,0 +1,10 @@
+# Giao thức cố định trước thực nghiệm PhoBERT seed 42
+
+Mục VI của FINAL_NCKH_FJCAI2027.docx đề xuất PhoBERT cho công việc tương lai. Đây là mở rộng suy luận thuộc tính TP.HCM so với các tỉnh khác. Không dùng churn làm đầu vào hoặc tác vụ phụ.
+
+- Nguồn runs/final_reconstruction, seed 42, dùng đúng thứ tự dòng đã lưu 48.000/16.000/16.000. Dùng matched_data của phobert_pilot.py, Raw và Full, seed-and-field σ=0,01. Giữ serialization V2, 26 trường, 256 token, từ chối vượt giới hạn, Underthesea và PhobertTokenizer. Hai nhãn và khóa định danh bị loại.
+- CUDA BF16 autocast khi train, suy luận FP32 như pilot. vinai/phobert-base revision ce23bbd954438fd5299906435183a8f9c93d009a, đầu phân loại mới hai lớp, seed 42 đặt lại mỗi lần, kiểm tra hash đầu. Gradient checkpointing, cross entropy hai logits, nhãn long 0/1. AdamW 2e-5, weight decay 0,01, không scheduler hay scaler. Microbatch 2, loss chia 8, tích lũy 8, clip L2 1 trước step. Hai epoch, 3.000 bước/epoch, không bù bước. Cùng thứ tự shuffle bằng generator seed 42. Dừng khi non-finite, OOM hoặc thiếu cập nhật.
+- Sanity độc lập trước khi chạy chính thức. Lấy 8 dòng đầu mỗi lớp theo thứ tự train seed 42. Mỗi điều kiện có model riêng, tối đa 120 bước trên đúng 16 mẫu, kiểm tra lại trên train mỗi 10 bước. Đạt khi loss giảm ít nhất 30%, accuracy ≥ 90%, gradient và thay đổi trọng số khác 0 ở cả backbone và head. Không chuyển trọng số sang lượt chính.
+- Ghi log bước, epoch, loss validation và ROC-AUC validation mỗi epoch. Checkpoint nguyên tử cuối mỗi epoch lưu model, optimizer, RNG Python/NumPy/torch/CUDA và generator lấy mẫu. Resume ở biên epoch đã hoàn tất gần nhất, bỏ phần epoch bị gián đoạn. Không chọn checkpoint theo validation.
+- Sau cả hai epoch 2 mới nạp lại hai checkpoint cuối, chọn riêng hai ngưỡng validation theo evaluation.choose_threshold rồi ghi khóa trước lần dự đoán test đầu tiên. Dùng evaluation.measure và accuracy, ΔAUC Full − Raw ghép cặp cùng dòng, 200 bootstrap theo lớp, percentile 95%. Kiểm toán lại từ CSV. LR/HGB chỉ đối chiếu mô tả.
+- Không chọn cấu hình theo kết quả test. Pilot trước đã quan sát một phần test seed 42. Không chạy seed khác. Dừng để đánh giá sau báo cáo.

@@ -1,0 +1,104 @@
+{
+  "type": "object",
+  "required": [
+    "version",
+    "topic",
+    "scope",
+    "dataset"
+  ],
+  "properties": {
+    "version": {
+      "const": "C6.1.0"
+    },
+    "topic": {
+      "const": "dataset_overview"
+    },
+    "scope": {
+      "const": "Nguồn tổng hợp và tập con đủ điều kiện"
+    },
+    "dataset": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "rows",
+          "fields",
+          "missing",
+          "duplicates",
+          "unique_ids",
+          "geo_positive",
+          "churn_positive",
+          "names",
+          "addresses",
+          "sha256",
+          "split_sha256",
+          "synthetic",
+          "excluded_test_union",
+          "eligible",
+          "train",
+          "inner",
+          "outer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "rows": {
+            "type": "integer"
+          },
+          "fields": {
+            "type": "integer"
+          },
+          "missing": {
+            "type": "integer"
+          },
+          "duplicates": {
+            "type": "integer"
+          },
+          "unique_ids": {
+            "type": "integer"
+          },
+          "geo_positive": {
+            "type": "integer"
+          },
+          "churn_positive": {
+            "type": "integer"
+          },
+          "names": {
+            "type": "integer"
+          },
+          "addresses": {
+            "type": "integer"
+          },
+          "sha256": {
+            "type": "string"
+          },
+          "split_sha256": {
+            "type": "string"
+          },
+          "synthetic": {
+            "type": "boolean"
+          },
+          "excluded_test_union": {
+            "type": "integer"
+          },
+          "eligible": {
+            "type": "integer"
+          },
+          "train": {
+            "type": "integer"
+          },
+          "inner": {
+            "type": "integer"
+          },
+          "outer": {
+            "type": "integer"
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false,
+  "title": "dataset_overview",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

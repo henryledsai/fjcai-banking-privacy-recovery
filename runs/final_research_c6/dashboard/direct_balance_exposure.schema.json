@@ -1,0 +1,292 @@
+{
+  "type": "object",
+  "required": [
+    "version",
+    "topic",
+    "scope",
+    "folds",
+    "distance",
+    "statistics"
+  ],
+  "properties": {
+    "version": {
+      "const": "C6.1.0"
+    },
+    "topic": {
+      "const": "direct_balance_exposure"
+    },
+    "scope": {
+      "const": "C5.3 phát hành 20 cột, tỷ lệ thang 0–1, đơn vị số dư chưa xác minh"
+    },
+    "folds": {
+      "type": "array",
+      "minItems": 15,
+      "maxItems": 15,
+      "items": {
+        "type": "object",
+        "required": [
+          "repeat",
+          "fold",
+          "median_train",
+          "mae",
+          "median_ae",
+          "rmse",
+          "zeros",
+          "mean_relative",
+          "spearman",
+          "pearson",
+          "retained",
+          "low_high",
+          "high_low",
+          "low_high_given_low",
+          "high_low_given_high",
+          "n_up",
+          "n_down",
+          "ae_q50",
+          "rel_q50",
+          "ae_q90",
+          "rel_q90",
+          "ae_q95",
+          "rel_q95",
+          "ae_q99",
+          "rel_q99"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "repeat": {
+            "type": "integer"
+          },
+          "fold": {
+            "type": "integer"
+          },
+          "median_train": {
+            "type": "number"
+          },
+          "mae": {
+            "type": "number"
+          },
+          "median_ae": {
+            "type": "number"
+          },
+          "rmse": {
+            "type": "number"
+          },
+          "zeros": {
+            "type": "integer"
+          },
+          "mean_relative": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "spearman": {
+            "type": "number"
+          },
+          "pearson": {
+            "type": "number"
+          },
+          "retained": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "low_high": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "high_low": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "low_high_given_low": {
+            "type": "number"
+          },
+          "high_low_given_high": {
+            "type": "number"
+          },
+          "n_up": {
+            "type": "integer"
+          },
+          "n_down": {
+            "type": "integer"
+          },
+          "ae_q50": {
+            "type": "number"
+          },
+          "rel_q50": {
+            "type": "number"
+          },
+          "ae_q90": {
+            "type": "number"
+          },
+          "rel_q90": {
+            "type": "number"
+          },
+          "ae_q95": {
+            "type": "number"
+          },
+          "rel_q95": {
+            "type": "number"
+          },
+          "ae_q99": {
+            "type": "number"
+          },
+          "rel_q99": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "distance": {
+      "type": "array",
+      "minItems": 90,
+      "maxItems": 90,
+      "items": {
+        "type": "object",
+        "required": [
+          "repeat",
+          "fold",
+          "band",
+          "left",
+          "right",
+          "n",
+          "up",
+          "down",
+          "rate"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "repeat": {
+            "type": "integer"
+          },
+          "fold": {
+            "type": "integer"
+          },
+          "band": {
+            "type": "integer"
+          },
+          "left": {
+            "type": "number"
+          },
+          "right": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "n": {
+            "type": "integer"
+          },
+          "up": {
+            "type": "integer"
+          },
+          "down": {
+            "type": "integer"
+          },
+          "rate": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "statistics": {
+      "type": "array",
+      "minItems": 18,
+      "maxItems": 18,
+      "items": {
+        "type": "object",
+        "required": [
+          "task",
+          "method",
+          "metric",
+          "reference",
+          "valid",
+          "lo",
+          "hi",
+          "mean",
+          "std",
+          "median",
+          "min",
+          "max",
+          "count"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "task": {
+            "type": "string",
+            "enum": [
+              "direct"
+            ]
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "A"
+            ]
+          },
+          "metric": {
+            "type": "string",
+            "enum": [
+              "mae",
+              "low_high",
+              "high_low",
+              "retained",
+              "ae_q50",
+              "ae_q90",
+              "ae_q95",
+              "ae_q99",
+              "rel_q50",
+              "rel_q90",
+              "rel_q95",
+              "rel_q99",
+              "median_ae",
+              "rmse",
+              "mean_relative",
+              "low_high_given_low",
+              "high_low_given_high",
+              "pearson"
+            ]
+          },
+          "reference": {
+            "type": "string",
+            "enum": [
+              "none"
+            ]
+          },
+          "valid": {
+            "type": "integer"
+          },
+          "lo": {
+            "type": "number"
+          },
+          "hi": {
+            "type": "number"
+          },
+          "mean": {
+            "type": "number"
+          },
+          "std": {
+            "type": "number"
+          },
+          "median": {
+            "type": "number"
+          },
+          "min": {
+            "type": "number"
+          },
+          "max": {
+            "type": "number"
+          },
+          "count": {
+            "type": "integer"
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false,
+  "title": "direct_balance_exposure",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

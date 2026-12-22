@@ -1,0 +1,32 @@
+﻿field,provenance,parents,Full,G1,G2,V2
+full_name,"CSV, generator unavailable",,token,absent,token,absent
+credit_sco,"CSV, generator unavailable",,noise,noise,noise,noise
+gender,"CSV, generator unavailable",,retained,retained,absent,absent
+age,"CSV, generator unavailable",,retained,retained,absent,absent
+occupation,"CSV, generator unavailable",,retained,retained,absent,absent
+balance,"CSV, generator unavailable",,noise,noise,noise,noise
+monthly_ir,"CSV, generator unavailable",,noise,noise,noise,noise
+address,"CSV, generator unavailable",,token,absent,token,absent
+tenure_ye,"CSV, generator unavailable",,retained,retained,retained,retained
+married,"CSV, generator unavailable",,retained,retained,absent,absent
+nums_card,"CSV, generator unavailable",,retained,retained,retained,retained
+nums_service,"CSV, generator unavailable",,retained,retained,retained,retained
+active_member,"CSV, generator unavailable",,retained,retained,retained,retained
+last_active_date,"CSV, generator unavailable",,epoch days,epoch days,epoch days,epoch days
+last_transaction_month,"CSV, generator unavailable",,retained,retained,retained,retained
+created_date,"CSV, generator unavailable",,epoch days,epoch days,epoch days,epoch days
+customer_segment,unknown provenance,,retained,retained,retained,retained
+engagement_score,unknown provenance,,retained,retained,retained,retained
+loyalty_level,unknown provenance,,retained,retained,retained,retained
+digital_behavior,unknown provenance,,retained,retained,retained,retained
+risk_score,"CSV, generator unavailable",,noise,noise,noise,noise
+risk_segment,unknown provenance,,retained,retained,retained,retained
+cluster_group,unknown provenance,,retained,retained,retained,retained
+balance_income_ratio,known formula,balance|monthly_ir,derived,derived,derived,derived
+customer_value_score,known formula,engagement_score|credit_sco|tenure_ye,derived,derived,derived,derived
+risk_credit_ratio,known formula,risk_score|credit_sco,derived,derived,derived,derived
+origin_province,policy,,absent,absent,absent,absent
+exit,policy,,absent,absent,absent,absent
+id,policy,,absent,absent,absent,absent
+identifier_digest,policy,,absent,absent,absent,absent
+token_mapping,policy,,absent,absent,absent,absent

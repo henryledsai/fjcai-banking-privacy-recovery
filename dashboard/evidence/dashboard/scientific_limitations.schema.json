@@ -1,0 +1,186 @@
+{
+  "type": "object",
+  "required": [
+    "version",
+    "topic",
+    "scope",
+    "claims",
+    "flagged_intervals"
+  ],
+  "properties": {
+    "version": {
+      "const": "C6.1.0"
+    },
+    "topic": {
+      "const": "scientific_limitations"
+    },
+    "scope": {
+      "const": "Phải đọc trạng thái hỗ trợ trước khi hiển thị nhận định"
+    },
+    "claims": {
+      "type": "array",
+      "minItems": 21,
+      "maxItems": 21,
+      "items": {
+        "type": "object",
+        "required": [
+          "claim_id",
+          "claim",
+          "source",
+          "evidence",
+          "protocol",
+          "metric",
+          "support",
+          "limitation",
+          "allowed",
+          "avoid"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "claim_id": {
+            "type": "string"
+          },
+          "claim": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "string"
+          },
+          "protocol": {
+            "type": "string"
+          },
+          "metric": {
+            "type": "string",
+            "enum": [
+              "printed precision",
+              "Δ AUC",
+              "số cặp",
+              "Mean − First",
+              "coverage và conditional accuracy",
+              "AUC",
+              "Δ FP và FN",
+              "Δ cost/1000",
+              "retained",
+              "ROC-AUC",
+              "AUC và Macro F1 riêng",
+              "share và recall",
+              "độ đúng theo decile",
+              "sigma",
+              "ngoại kiểm",
+              "phạm vi"
+            ]
+          },
+          "support": {
+            "type": "string",
+            "enum": [
+              "Supported within scope",
+              "Exploratory",
+              "Partially supported",
+              "Unsupported",
+              "Requires external validation"
+            ]
+          },
+          "limitation": {
+            "type": "string"
+          },
+          "allowed": {
+            "type": "string"
+          },
+          "avoid": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "flagged_intervals": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "items": {
+        "type": "object",
+        "required": [
+          "task",
+          "method",
+          "metric",
+          "reference",
+          "valid",
+          "lo",
+          "hi",
+          "mean",
+          "std",
+          "median",
+          "min",
+          "max",
+          "count"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "task": {
+            "type": "string",
+            "enum": [
+              "balance",
+              "age",
+              "geography",
+              "direct"
+            ]
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "LR",
+              "HGB",
+              "prior",
+              "A"
+            ]
+          },
+          "metric": {
+            "type": "string",
+            "enum": [
+              "ece",
+              "spearman"
+            ]
+          },
+          "reference": {
+            "type": "string",
+            "enum": [
+              "none"
+            ]
+          },
+          "valid": {
+            "type": "integer"
+          },
+          "lo": {
+            "type": "number"
+          },
+          "hi": {
+            "type": "number"
+          },
+          "mean": {
+            "type": "number"
+          },
+          "std": {
+            "type": "number"
+          },
+          "median": {
+            "type": "number"
+          },
+          "min": {
+            "type": "number"
+          },
+          "max": {
+            "type": "number"
+          },
+          "count": {
+            "type": "integer"
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false,
+  "title": "scientific_limitations",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

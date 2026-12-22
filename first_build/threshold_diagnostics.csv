@@ -1,0 +1,13 @@
+model,seed,condition,test_class_totals_match,counts_match_using_validation_cutoff,same_counts_possible_with_a_cutoff,paper_printed_cutoff_compatible
+HGB,42,full,True,False,False,False
+HGB,42,raw,True,True,True,True
+HGB,43,full,True,False,False,False
+HGB,43,raw,True,False,True,True
+HGB,44,full,True,False,False,False
+HGB,44,raw,True,True,True,True
+LR,42,full,True,False,False,False
+LR,42,raw,True,False,True,True
+LR,43,full,True,False,False,False
+LR,43,raw,True,True,True,True
+LR,44,full,True,False,False,False
+LR,44,raw,True,False,True,True

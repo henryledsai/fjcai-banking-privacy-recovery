@@ -1,0 +1,93 @@
+﻿target,position,field
+Geographic,1,full_name
+Geographic,2,credit_sco
+Geographic,3,gender
+Geographic,4,age
+Geographic,5,occupation
+Geographic,6,balance
+Geographic,7,monthly_ir
+Geographic,8,address
+Geographic,9,tenure_ye
+Geographic,10,married
+Geographic,11,nums_card
+Geographic,12,nums_service
+Geographic,13,active_member
+Geographic,14,last_active_date
+Geographic,15,last_transaction_month
+Geographic,16,created_date
+Geographic,17,customer_segment
+Geographic,18,engagement_score
+Geographic,19,loyalty_level
+Geographic,20,digital_behavior
+Geographic,21,risk_score
+Geographic,22,risk_segment
+Geographic,23,cluster_group
+Geographic,24,balance_income_ratio
+Geographic,25,customer_value_score
+Geographic,26,risk_credit_ratio
+Gender,1,credit_sco
+Gender,2,occupation
+Gender,3,balance
+Gender,4,monthly_ir
+Gender,5,address
+Gender,6,tenure_ye
+Gender,7,married
+Gender,8,nums_card
+Gender,9,nums_service
+Gender,10,active_member
+Gender,11,last_active_date
+Gender,12,last_transaction_month
+Gender,13,created_date
+Gender,14,balance_income_ratio
+Age Group,1,credit_sco
+Age Group,2,occupation
+Age Group,3,balance
+Age Group,4,monthly_ir
+Age Group,5,address
+Age Group,6,tenure_ye
+Age Group,7,married
+Age Group,8,nums_card
+Age Group,9,nums_service
+Age Group,10,active_member
+Age Group,11,last_active_date
+Age Group,12,last_transaction_month
+Age Group,13,created_date
+Age Group,14,balance_income_ratio
+Encoded Marital Status,1,credit_sco
+Encoded Marital Status,2,occupation
+Encoded Marital Status,3,balance
+Encoded Marital Status,4,monthly_ir
+Encoded Marital Status,5,address
+Encoded Marital Status,6,tenure_ye
+Encoded Marital Status,7,nums_card
+Encoded Marital Status,8,nums_service
+Encoded Marital Status,9,active_member
+Encoded Marital Status,10,last_active_date
+Encoded Marital Status,11,last_transaction_month
+Encoded Marital Status,12,created_date
+Encoded Marital Status,13,balance_income_ratio
+Occupation,1,credit_sco
+Occupation,2,balance
+Occupation,3,monthly_ir
+Occupation,4,address
+Occupation,5,tenure_ye
+Occupation,6,married
+Occupation,7,nums_card
+Occupation,8,nums_service
+Occupation,9,active_member
+Occupation,10,last_active_date
+Occupation,11,last_transaction_month
+Occupation,12,created_date
+Occupation,13,balance_income_ratio
+Balance Group,1,credit_sco
+Balance Group,2,occupation
+Balance Group,3,monthly_ir
+Balance Group,4,address
+Balance Group,5,tenure_ye
+Balance Group,6,married
+Balance Group,7,nums_card
+Balance Group,8,nums_service
+Balance Group,9,active_member
+Balance Group,10,last_active_date
+Balance Group,11,last_transaction_month
+Balance Group,12,created_date

@@ -1,0 +1,139 @@
+{
+  "type": "object",
+  "required": [
+    "version",
+    "topic",
+    "scope",
+    "overview",
+    "inventory"
+  ],
+  "properties": {
+    "version": {
+      "const": "C6.1.0"
+    },
+    "topic": {
+      "const": "project_overview"
+    },
+    "scope": {
+      "const": "C6 · Phạm vi nghiên cứu, không cộng các giai đoạn"
+    },
+    "overview": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "title",
+          "version",
+          "architecture",
+          "modules",
+          "benchmark",
+          "pairs",
+          "ablation",
+          "matched",
+          "reference_cells",
+          "independent_confirmation"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          },
+          "architecture": {
+            "type": "string"
+          },
+          "modules": {
+            "type": "integer"
+          },
+          "benchmark": {
+            "type": "integer"
+          },
+          "pairs": {
+            "type": "integer"
+          },
+          "ablation": {
+            "type": "integer"
+          },
+          "matched": {
+            "type": "integer"
+          },
+          "reference_cells": {
+            "type": "integer"
+          },
+          "independent_confirmation": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "inventory": {
+      "type": "array",
+      "minItems": 19,
+      "maxItems": 19,
+      "items": {
+        "type": "object",
+        "required": [
+          "phase",
+          "successful_new_fits",
+          "configs",
+          "reuse",
+          "scope",
+          "evidence",
+          "protocol"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "phase": {
+            "type": "string",
+            "enum": [
+              "Reconstruction",
+              "B1",
+              "B1.1",
+              "B2",
+              "B3",
+              "B3.1",
+              "B3.2",
+              "B3.3",
+              "B3.4",
+              "B3.4.1",
+              "Geographic Frozen",
+              "B4",
+              "C1–C2",
+              "C3",
+              "C4",
+              "C5.1",
+              "C5.2",
+              "C5.3",
+              "C6"
+            ]
+          },
+          "successful_new_fits": {
+            "type": "integer"
+          },
+          "configs": {
+            "type": "integer"
+          },
+          "reuse": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "string"
+          },
+          "protocol": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false,
+  "title": "project_overview",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

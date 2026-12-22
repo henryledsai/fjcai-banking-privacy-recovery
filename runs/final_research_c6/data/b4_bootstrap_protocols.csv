@@ -1,0 +1,7 @@
+﻿source_ci,source_protocol,bootstrap_repetitions,bootstrap_method,pairs
+runs/extended_attribute_b3_3_official/paired_main_18.csv,EXTENDED_ATTRIBUTE_B3_3_PROTOCOL.md,2000,paired class-stratified percentile 95%,18
+runs/extended_attribute_b3_4_complete/paired_main_72.csv,EXTENDED_ATTRIBUTE_B3_4_PROTOCOL.md,2000,paired class-stratified percentile 95%,63
+runs/extended_attribute_b3_4_complete/paired_main_72.csv,EXTENDED_ATTRIBUTE_B3_4_PROTOCOL.md + EXTENDED_ATTRIBUTE_B3_4_1_PROTOCOL_V2.md,2000,paired class-stratified percentile 95%,9
+runs/multi_attribute_b2_official/paired_intervals_12.csv,MULTI_ATTRIBUTE_B2_PROTOCOL.md,200,paired class-stratified percentile 95%,12
+runs/multi_attribute_b3/paired_intervals_48.csv,MULTI_ATTRIBUTE_B3_PROTOCOL.md,200,paired class-stratified percentile 95%,48
+runs/transformer_comparison_final/paired_intervals_30.csv,TRANSFORMER_COMPARISON_PROTOCOL.md,200,paired class-stratified percentile 95%,30

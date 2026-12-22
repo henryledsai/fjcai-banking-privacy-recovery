@@ -1,0 +1,9 @@
+﻿position,module,candidate
+1,Kiểm tra dữ liệu và SHA-256,Giữ trách nhiệm
+2,Chính sách PII theo trường,Chỉ cho phép 17 nguồn
+3,Token hóa nhất quán 128 bit,Không tạo token
+4,Băm định danh theo cột và loại khóa,Loại ID và digest trước learner
+5,Nhiễu nhân Gaussian,Giữ trách nhiệm
+6,Tạo đặc trưng,Giữ trách nhiệm
+7,Đánh giá mô hình,Giữ trách nhiệm
+8,Tổng hợp và báo cáo,Giữ trách nhiệm

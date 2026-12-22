@@ -1,0 +1,317 @@
+.d5 {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(0, 1fr);
+  font-variant-numeric: tabular-nums;
+}
+.d5 .heading,
+.dRow,
+.dTabs,
+.dPick,
+.dLegend,
+.d5 .heading a {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.d5 a {
+  font-weight: 600;
+  color: var(--accent);
+  display: inline-block;
+  margin-top: 10px;
+}
+.d5 .heading a {
+  margin: 0;
+}
+.d5 p,
+.dRow,
+.d5 small,
+.dLegend,
+.dQuad {
+  color: var(--muted);
+  font-size: 0.94em;
+  line-height: 1.6;
+}
+.d5 .chart > p:not(.source) {
+  margin: 14px 0;
+}
+.dTabs {
+  border-bottom: 1px solid var(--line);
+  gap: 4px;
+}
+.dTabs button {
+  padding: 10px 14px;
+  border-bottom: 3px solid transparent;
+  font-weight: 600;
+  color: var(--muted);
+}
+.dTabs button[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.dPick {
+  padding: 3px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  gap: 2px;
+}
+.d5 .dRow button,
+.d5 .dPick button,
+.d5 select {
+  padding: 6px 10px;
+  border-radius: 7px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.d5 .dRow > button,
+.d5 select {
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+.d5 .dPick button[aria-pressed="true"],
+.d5 .dRow > button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--paper);
+}
+.d5 .dRow details {
+  margin: 0 0 0 auto;
+}
+.dCards,
+.dGrid,
+.dQuad {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.dCards .box {
+  padding: 15px 19px;
+}
+.dCards strong {
+  display: block;
+  font-size: 1.65em;
+  letter-spacing: -0.04em;
+  margin: 3px 0;
+}
+.dCards span {
+  font-weight: 600;
+  color: var(--muted);
+}
+.dGrid {
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  align-items: start;
+}
+.dGrid > * {
+  min-width: 0;
+}
+.dPanel.expanded {
+  grid-column: 1/-1;
+  grid-row: 1;
+  font-size: 1.18em;
+}
+.dPanel.expanded .plot {
+  height: 60vh;
+}
+.d5 .plot {
+  overflow: clip;
+  height: clamp(270px, 32vh, 410px);
+}
+.dPanel .dRow {
+  margin: 14px 0;
+}
+.dLegend {
+  margin: 10px 0;
+}
+.dLegend span {
+  font-weight: 650;
+  color: #3779d9;
+}
+.dLegend span + span {
+  color: var(--accent);
+}
+.dQuad {
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+}
+.dQuad span {
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: #4989df18;
+}
+.dQuad span:nth-child(2) {
+  background: #9371d71c;
+}
+.dQuad span:nth-child(3) {
+  background: #dd9c3817;
+}
+.dQuad span:nth-child(4) {
+  background: #a0b3ca15;
+}
+.dQuad b {
+  float: right;
+}
+.d5 h3 {
+  font-size: 1.04em;
+  font-weight: 650;
+  margin: 12px 0 6px;
+}
+.dForest {
+  border-top: 1px solid var(--line);
+  padding: 6px 0;
+}
+.dForest > div {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr) 92px;
+  gap: 4px;
+  align-items: center;
+  min-height: 32px;
+}
+.dForest b {
+  text-align: right;
+}
+.dForest small {
+  font-weight: 450;
+  float: right;
+  grid-column: 2/-1;
+  text-align: right;
+}
+.dScale {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85em;
+  color: var(--muted);
+}
+.dRange,
+.dTrack {
+  position: relative;
+  height: 5px;
+  background: var(--line);
+  border-radius: 6px;
+}
+.dRange i,
+.dTrack:before {
+  content: "";
+  position: absolute;
+  top: -11px;
+  height: 27px;
+  border-left: 1px dashed var(--muted);
+  left: 50%;
+}
+.dRange b,
+.dRange em,
+.dTrack i {
+  position: absolute;
+  height: 100%;
+  border-radius: 4px;
+}
+.dRange em {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+.dBars {
+  margin: 16px 0;
+}
+.dBars > div {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  min-height: 40px;
+  font-size: 0.94em;
+}
+.dBars span {
+  width: 125px;
+}
+.dTrack {
+  flex: 1;
+  height: 10px;
+  background: var(--bg);
+}
+.dProxy {
+  margin-bottom: 10px;
+}
+.dProxy > div {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 10px;
+}
+.dProxy i {
+  display: block;
+  height: 6px;
+  border-radius: 3px;
+}
+.d5 .note {
+  margin-top: 14px;
+}
+.d5 .scroll {
+  max-width: 100%;
+  max-height: 480px;
+}
+.d5 td,
+.d5 th {
+  white-space: nowrap;
+  padding: 9px 8px;
+}
+.d5 .chart {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1200px) {
+  .dGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .dCards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 680px) {
+  .d5 {
+    gap: 12px;
+  }
+  .d5 .chart,
+  .dCards .box {
+    padding: 13px;
+  }
+  .dTabs button {
+    padding: 7px;
+    font-size: 13px;
+  }
+  .dCards {
+    gap: 8px;
+  }
+  .dCards strong {
+    font-size: 1.25em;
+  }
+  .dCards .box {
+    overflow-wrap: anywhere;
+  }
+  .dQuad span {
+    padding: 6px;
+    font-size: 11px;
+  }
+  .dBars span {
+    width: 84px;
+  }
+  .dBars > div {
+    font-size: 11px;
+    gap: 5px;
+  }
+  .d5 select {
+    max-width: 100%;
+  }
+  .d5 .plot {
+    height: 300px;
+  }
+  .dForest > div {
+    grid-template-columns: 34px minmax(0, 1fr) 84px;
+  }
+  .d5 .dRow details {
+    margin: 0;
+  }
+  .d5 .dRow {
+    gap: 6px;
+  }
+}

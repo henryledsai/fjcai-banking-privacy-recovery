@@ -1,0 +1,462 @@
+{
+  "type": "object",
+  "required": [
+    "version",
+    "topic",
+    "scope",
+    "test",
+    "components",
+    "diagnostic"
+  ],
+  "properties": {
+    "version": {
+      "const": "C6.1.0"
+    },
+    "topic": {
+      "const": "privacy_utility_analysis"
+    },
+    "scope": {
+      "const": "C1–C2 test tái dựng và C3 validation riêng"
+    },
+    "test": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": [
+          "model",
+          "seed",
+          "raw_auc_privacy",
+          "full_auc_privacy",
+          "delta_auc_privacy",
+          "raw_auc_utility",
+          "full_auc_utility",
+          "delta_auc_utility",
+          "privacy_lower_95",
+          "privacy_upper_95"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "model": {
+            "type": "string",
+            "enum": [
+              "LR",
+              "HGB"
+            ]
+          },
+          "seed": {
+            "type": "integer"
+          },
+          "raw_auc_privacy": {
+            "type": "number"
+          },
+          "full_auc_privacy": {
+            "type": "number"
+          },
+          "delta_auc_privacy": {
+            "type": "number"
+          },
+          "raw_auc_utility": {
+            "type": "number"
+          },
+          "full_auc_utility": {
+            "type": "number"
+          },
+          "delta_auc_utility": {
+            "type": "number"
+          },
+          "privacy_lower_95": {
+            "type": "number"
+          },
+          "privacy_upper_95": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "components": {
+      "type": "array",
+      "minItems": 32,
+      "maxItems": 32,
+      "items": {
+        "type": "object",
+        "required": [
+          "task",
+          "model",
+          "contrast",
+          "left",
+          "right",
+          "delta_roc_auc_mean",
+          "delta_roc_auc_std",
+          "delta_ap_mean",
+          "delta_ap_std",
+          "delta_pr_auc_mean",
+          "delta_pr_auc_std",
+          "delta_brier_mean",
+          "delta_brier_std",
+          "delta_log_loss_mean",
+          "delta_log_loss_std",
+          "delta_threshold_mean",
+          "delta_threshold_std",
+          "delta_accuracy_mean",
+          "delta_accuracy_std",
+          "delta_precision_mean",
+          "delta_precision_std",
+          "delta_recall_mean",
+          "delta_recall_std",
+          "delta_f1_mean",
+          "delta_f1_std",
+          "delta_balanced_accuracy_mean",
+          "delta_balanced_accuracy_std",
+          "delta_tn_mean",
+          "delta_tn_std",
+          "delta_fp_mean",
+          "delta_fp_std",
+          "delta_fn_mean",
+          "delta_fn_std",
+          "delta_tp_mean",
+          "delta_tp_std",
+          "delta_predicted_positive_rate_mean",
+          "delta_predicted_positive_rate_std"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "task": {
+            "type": "string",
+            "enum": [
+              "geography",
+              "churn"
+            ]
+          },
+          "model": {
+            "type": "string",
+            "enum": [
+              "LR",
+              "HGB"
+            ]
+          },
+          "contrast": {
+            "type": "integer"
+          },
+          "left": {
+            "type": "string"
+          },
+          "right": {
+            "type": "string"
+          },
+          "delta_roc_auc_mean": {
+            "type": "number"
+          },
+          "delta_roc_auc_std": {
+            "type": "number"
+          },
+          "delta_ap_mean": {
+            "type": "number"
+          },
+          "delta_ap_std": {
+            "type": "number"
+          },
+          "delta_pr_auc_mean": {
+            "type": "number"
+          },
+          "delta_pr_auc_std": {
+            "type": "number"
+          },
+          "delta_brier_mean": {
+            "type": "number"
+          },
+          "delta_brier_std": {
+            "type": "number"
+          },
+          "delta_log_loss_mean": {
+            "type": "number"
+          },
+          "delta_log_loss_std": {
+            "type": "number"
+          },
+          "delta_threshold_mean": {
+            "type": "number"
+          },
+          "delta_threshold_std": {
+            "type": "number"
+          },
+          "delta_accuracy_mean": {
+            "type": "number"
+          },
+          "delta_accuracy_std": {
+            "type": "number"
+          },
+          "delta_precision_mean": {
+            "type": "number"
+          },
+          "delta_precision_std": {
+            "type": "number"
+          },
+          "delta_recall_mean": {
+            "type": "number"
+          },
+          "delta_recall_std": {
+            "type": "number"
+          },
+          "delta_f1_mean": {
+            "type": "number"
+          },
+          "delta_f1_std": {
+            "type": "number"
+          },
+          "delta_balanced_accuracy_mean": {
+            "type": "number"
+          },
+          "delta_balanced_accuracy_std": {
+            "type": "number"
+          },
+          "delta_tn_mean": {
+            "type": "number"
+          },
+          "delta_tn_std": {
+            "type": "number"
+          },
+          "delta_fp_mean": {
+            "type": "number"
+          },
+          "delta_fp_std": {
+            "type": "number"
+          },
+          "delta_fn_mean": {
+            "type": "number"
+          },
+          "delta_fn_std": {
+            "type": "number"
+          },
+          "delta_tp_mean": {
+            "type": "number"
+          },
+          "delta_tp_std": {
+            "type": "number"
+          },
+          "delta_predicted_positive_rate_mean": {
+            "type": "number"
+          },
+          "delta_predicted_positive_rate_std": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "diagnostic": {
+      "type": "array",
+      "minItems": 42,
+      "maxItems": 42,
+      "items": {
+        "type": "object",
+        "required": [
+          "task",
+          "model",
+          "config",
+          "roc_auc_mean",
+          "roc_auc_std",
+          "ap_mean",
+          "ap_std",
+          "balanced_accuracy_mean",
+          "balanced_accuracy_std",
+          "f1_mean",
+          "f1_std",
+          "recall_mean",
+          "recall_std",
+          "precision_mean",
+          "precision_std",
+          "brier_mean",
+          "brier_std",
+          "log_loss_mean",
+          "log_loss_std",
+          "fp_mean",
+          "fp_std",
+          "fn_mean",
+          "fn_std",
+          "threshold_mean",
+          "threshold_std",
+          "delta_roc_auc_mean",
+          "delta_roc_auc_std",
+          "delta_ap_mean",
+          "delta_ap_std",
+          "delta_balanced_accuracy_mean",
+          "delta_balanced_accuracy_std",
+          "delta_f1_mean",
+          "delta_f1_std",
+          "delta_recall_mean",
+          "delta_recall_std",
+          "delta_precision_mean",
+          "delta_precision_std",
+          "delta_brier_mean",
+          "delta_brier_std",
+          "delta_log_loss_mean",
+          "delta_log_loss_std",
+          "delta_fp_mean",
+          "delta_fp_std",
+          "delta_fn_mean",
+          "delta_fn_std",
+          "delta_threshold_mean",
+          "delta_threshold_std"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "task": {
+            "type": "string",
+            "enum": [
+              "age",
+              "balance",
+              "churn",
+              "geography"
+            ]
+          },
+          "model": {
+            "type": "string",
+            "enum": [
+              "HGB",
+              "LR"
+            ]
+          },
+          "config": {
+            "type": "string"
+          },
+          "roc_auc_mean": {
+            "type": "number"
+          },
+          "roc_auc_std": {
+            "type": "number"
+          },
+          "ap_mean": {
+            "type": "number"
+          },
+          "ap_std": {
+            "type": "number"
+          },
+          "balanced_accuracy_mean": {
+            "type": "number"
+          },
+          "balanced_accuracy_std": {
+            "type": "number"
+          },
+          "f1_mean": {
+            "type": "number"
+          },
+          "f1_std": {
+            "type": "number"
+          },
+          "recall_mean": {
+            "type": "number"
+          },
+          "recall_std": {
+            "type": "number"
+          },
+          "precision_mean": {
+            "type": "number"
+          },
+          "precision_std": {
+            "type": "number"
+          },
+          "brier_mean": {
+            "type": "number"
+          },
+          "brier_std": {
+            "type": "number"
+          },
+          "log_loss_mean": {
+            "type": "number"
+          },
+          "log_loss_std": {
+            "type": "number"
+          },
+          "fp_mean": {
+            "type": "number"
+          },
+          "fp_std": {
+            "type": "number"
+          },
+          "fn_mean": {
+            "type": "number"
+          },
+          "fn_std": {
+            "type": "number"
+          },
+          "threshold_mean": {
+            "type": "number"
+          },
+          "threshold_std": {
+            "type": "number"
+          },
+          "delta_roc_auc_mean": {
+            "type": "number"
+          },
+          "delta_roc_auc_std": {
+            "type": "number"
+          },
+          "delta_ap_mean": {
+            "type": "number"
+          },
+          "delta_ap_std": {
+            "type": "number"
+          },
+          "delta_balanced_accuracy_mean": {
+            "type": "number"
+          },
+          "delta_balanced_accuracy_std": {
+            "type": "number"
+          },
+          "delta_f1_mean": {
+            "type": "number"
+          },
+          "delta_f1_std": {
+            "type": "number"
+          },
+          "delta_recall_mean": {
+            "type": "number"
+          },
+          "delta_recall_std": {
+            "type": "number"
+          },
+          "delta_precision_mean": {
+            "type": "number"
+          },
+          "delta_precision_std": {
+            "type": "number"
+          },
+          "delta_brier_mean": {
+            "type": "number"
+          },
+          "delta_brier_std": {
+            "type": "number"
+          },
+          "delta_log_loss_mean": {
+            "type": "number"
+          },
+          "delta_log_loss_std": {
+            "type": "number"
+          },
+          "delta_fp_mean": {
+            "type": "number"
+          },
+          "delta_fp_std": {
+            "type": "number"
+          },
+          "delta_fn_mean": {
+            "type": "number"
+          },
+          "delta_fn_std": {
+            "type": "number"
+          },
+          "delta_threshold_mean": {
+            "type": "number"
+          },
+          "delta_threshold_std": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false,
+  "title": "privacy_utility_analysis",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

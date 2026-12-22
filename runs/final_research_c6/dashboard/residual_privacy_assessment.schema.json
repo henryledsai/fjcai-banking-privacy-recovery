@@ -1,0 +1,352 @@
+{
+  "type": "object",
+  "required": [
+    "version",
+    "topic",
+    "scope",
+    "primary",
+    "secondary",
+    "classes",
+    "proxy"
+  ],
+  "properties": {
+    "version": {
+      "const": "C6.1.0"
+    },
+    "topic": {
+      "const": "residual_privacy_assessment"
+    },
+    "scope": {
+      "const": "C5.3 outer, balance 18 cột, còn lại 20"
+    },
+    "primary": {
+      "type": "array",
+      "minItems": 30,
+      "maxItems": 30,
+      "items": {
+        "type": "object",
+        "required": [
+          "task",
+          "method",
+          "metric",
+          "reference",
+          "valid",
+          "lo",
+          "hi",
+          "mean",
+          "std",
+          "median",
+          "min",
+          "max",
+          "count"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "task": {
+            "type": "string",
+            "enum": [
+              "occupation",
+              "married",
+              "balance",
+              "gender",
+              "age",
+              "geography"
+            ]
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "LR",
+              "HGB",
+              "majority",
+              "prior",
+              "random"
+            ]
+          },
+          "metric": {
+            "type": "string",
+            "enum": [
+              "macro_f1",
+              "roc_auc"
+            ]
+          },
+          "reference": {
+            "type": "string",
+            "enum": [
+              "none"
+            ]
+          },
+          "valid": {
+            "type": "integer"
+          },
+          "lo": {
+            "type": "number"
+          },
+          "hi": {
+            "type": "number"
+          },
+          "mean": {
+            "type": "number"
+          },
+          "std": {
+            "type": "number"
+          },
+          "median": {
+            "type": "number"
+          },
+          "min": {
+            "type": "number"
+          },
+          "max": {
+            "type": "number"
+          },
+          "count": {
+            "type": "integer"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "type": "array",
+      "minItems": 30,
+      "maxItems": 30,
+      "items": {
+        "type": "object",
+        "required": [
+          "task",
+          "method",
+          "accuracy",
+          "balanced_accuracy",
+          "ap",
+          "macro_auc_ovr",
+          "brier",
+          "ece",
+          "majority_share",
+          "predicted_classes",
+          "log_loss"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "task": {
+            "type": "string",
+            "enum": [
+              "age",
+              "balance",
+              "gender",
+              "geography",
+              "married",
+              "occupation"
+            ]
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "HGB",
+              "LR",
+              "majority",
+              "prior",
+              "random"
+            ]
+          },
+          "accuracy": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "balanced_accuracy": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "ap": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "macro_auc_ovr": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "brier": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "ece": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "majority_share": {
+            "type": "number"
+          },
+          "predicted_classes": {
+            "type": "number"
+          },
+          "log_loss": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "classes": {
+      "type": "array",
+      "minItems": 110,
+      "maxItems": 110,
+      "items": {
+        "type": "object",
+        "required": [
+          "task",
+          "method",
+          "class_id",
+          "label",
+          "support",
+          "predicted",
+          "share",
+          "precision",
+          "recall",
+          "f1",
+          "auc"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "task": {
+            "type": "string",
+            "enum": [
+              "age",
+              "balance",
+              "gender",
+              "geography",
+              "married",
+              "occupation"
+            ]
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "HGB",
+              "LR",
+              "majority",
+              "prior",
+              "random"
+            ]
+          },
+          "class_id": {
+            "type": "integer"
+          },
+          "label": {
+            "type": "string"
+          },
+          "support": {
+            "type": "number"
+          },
+          "predicted": {
+            "type": "number"
+          },
+          "share": {
+            "type": "number"
+          },
+          "precision": {
+            "type": "number"
+          },
+          "recall": {
+            "type": "number"
+          },
+          "f1": {
+            "type": "number"
+          },
+          "auc": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "proxy": {
+      "type": "array",
+      "minItems": 160,
+      "maxItems": 160,
+      "items": {
+        "type": "object",
+        "required": [
+          "task",
+          "fields",
+          "train_keys",
+          "pure_train_keys",
+          "matched",
+          "coverage",
+          "correct",
+          "pure_matched",
+          "pure_correct",
+          "supported",
+          "deterministic",
+          "matched_accuracy",
+          "pure_precision"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "task": {
+            "type": "string",
+            "enum": [
+              "age",
+              "balance",
+              "gender",
+              "geography",
+              "married",
+              "occupation"
+            ]
+          },
+          "fields": {
+            "type": "string"
+          },
+          "train_keys": {
+            "type": "integer"
+          },
+          "pure_train_keys": {
+            "type": "integer"
+          },
+          "matched": {
+            "type": "integer"
+          },
+          "coverage": {
+            "type": "number"
+          },
+          "correct": {
+            "type": "integer"
+          },
+          "pure_matched": {
+            "type": "integer"
+          },
+          "pure_correct": {
+            "type": "integer"
+          },
+          "supported": {
+            "type": "integer"
+          },
+          "deterministic": {
+            "type": "integer"
+          },
+          "matched_accuracy": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "pure_precision": {
+            "type": [
+              "null",
+              "number"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false,
+  "title": "residual_privacy_assessment",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

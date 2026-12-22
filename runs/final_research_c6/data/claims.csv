@@ -1,0 +1,22 @@
+﻿claim_id,claim,source,evidence,protocol,metric,support,limitation,allowed,avoid
+K01,Tái dựng khớp 47/122 ô,R,data/paper_122.csv,Reconstruction V2,printed precision,Supported within scope,Không có dự đoán gốc,Tái dựng một phần,Mã gốc đã được phục hồi
+K02,Full V1 thay đổi rất ít AUC địa lý của LR và HGB,R,data/c1_2_privacy_utility_summary.csv,Reconstruction V2,Δ AUC,Supported within scope,Ba seed giao nhau,Mức thay đổi quan sát nhỏ,Chứng minh tương đương
+K03,B4 đủ 360 khóa và 180 cặp,B4,data/paired_main_180.csv,B4 by source version,số cặp,Supported within scope,10 probe phục hồi,Đủ ma trận công bố nội bộ,360 lần huấn luyện encoder
+K04,Thứ hạng pooling phụ thuộc nhiệm vụ và encoder,B4,data/b4_method_contrasts.csv,B4 by source version,Mean − First,Exploratory,So nhiều phương pháp,Chênh lệch mô tả,Pooling tốt nhất toàn cục
+K05,Token tên giữ liên hệ với nhãn giới trên khóa khớp,C3,data/c3_token_linkability_summary.csv,C3,coverage và conditional accuracy,Supported within scope,Cần dữ liệu gắn nhãn,Rủi ro khi phát token,Tái định danh người thật
+K06,G2 đóng góp phần lớn mức giảm địa lý của A,C4,data/c4_privacy_utility_summary.csv,C4,AUC,Exploratory,Cùng validation chọn A,Động cơ thiết kế,Hiệu quả nhân quả của từng cột
+K07,Địa lý giảm ở 30/30 cặp ngoài,C5.2,data/c52_fold_summary.csv,C5.2,Δ AUC,Supported within scope,"Hai mô hình, mẫu nội bộ",Giảm nhất quán trong thiết kế,Chặn được mọi đối thủ
+K08,A giữ thứ hạng churn gần V1,C5.2,data/c52_bootstrap_intervals.csv,C5.2,Δ AUC,Partially supported,"CI chứa 0, không margin",Hiệu trung bình nhỏ,Nghiệp vụ tương đương
+K09,Ngưỡng thay đổi số FP và FN,C5.2,data/c52_transitions_mean.csv,C5.2,Δ FP và FN,Supported within scope,Ngưỡng từ inner,Đếm thay đổi cùng dòng,AUC bằng nhau nên quyết định giống nhau
+K10,Chi phí phụ thuộc tỷ lệ FN/FP,C5.2,data/c52_cost_summary.csv,C5.2,Δ cost/1000,Exploratory,Chi phí giả định,Độ nhạy kịch bản,Lợi nhuận ngân hàng
+K11,"A giữ nhóm số dư khoảng 99,746%",C5.3,data/c53_direct_balance.csv,C5.3,retained,Supported within scope,Median theo train,Phơi lộ trực tiếp cao,Xác định số dư chính xác
+K12,"Khi ẩn nguồn, nhóm số dư vẫn suy ra được",C5.3,data/c53_primary.csv,C5.3,ROC-AUC,Supported within scope,"18 cột, nhị phân",Phân nhóm có tín hiệu mạnh,Khôi phục số dư liên tục
+K13,Giới gần mốc ngẫu nhiên,C5.3,data/c53_primary.csv,C5.3,ROC-AUC,Partially supported,Chỉ LR và HGB,Chưa có bằng chứng xếp hạng ổn định,Dữ liệu an toàn
+K14,Tuổi và nghề còn tín hiệu,C5.3,data/c53_primary.csv,C5.3,AUC và Macro F1 riêng,Supported within scope,Các mốc khác nhau,So với baseline từng đích,Xếp hạng chéo metric
+K15,Dự đoán hôn nhân tập trung mã 1,C5.3,data/c53_class_summary.csv,C5.3,share và recall,Supported within scope,Mã danh nghĩa,Xem từng lớp,Suy diễn ý nghĩa xã hội
+K16,monthly_ir có liên hệ với nhóm số dư,C5.3,data/c53_proxy_summary.csv,C5.3,độ đúng theo decile,Exploratory,Thiếu mã sinh,Liên hệ thống kê,Nguồn sinh tất định
+K17,A làm tăng rủi ro số dư so với B4,B4 và C5.3,data/comparability.csv,B4 và C5.3,ROC-AUC,Unsupported,Khác schema và mẫu,Chỉ mô tả hai mức,Kết luận tăng do V2
+K18,Nhiễu 1% bảo đảm DP,V1 và A,data/c53_lineage.csv,V1 và A,sigma,Unsupported,Không có phân tích độ nhạy,Nêu tham số nhiễu,Bảo đảm riêng tư tuyệt đối
+K19,Có thể dùng cho khách hàng thật,C5.2 và C5.3,data/comparability.csv,C5.2 và C5.3,ngoại kiểm,Requires external validation,Dữ liệu tổng hợp,Cần nguồn và đánh giá ngoài,Sẵn sàng triển khai
+K20,Churn dự báo hành vi tương lai,C5.2,data/c52_mean_metrics.csv,C5.2,ROC-AUC,Requires external validation,Chưa có mốc exit,Phân loại hồi cứu,Dự báo tương lai đã xác minh
+K21,Đóng góp mới trên toàn thế giới,C6,data/phase_inventory.csv,C6,phạm vi,Unsupported,Chưa tổng quan hệ thống,Mở rộng so với bản thảo,Tính mới toàn cầu

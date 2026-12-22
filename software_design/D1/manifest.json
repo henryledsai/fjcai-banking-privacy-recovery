@@ -1,0 +1,68 @@
+{
+  "product": "BankPrivacy Lab",
+  "phase": "D1",
+  "date": "2026-12-22",
+  "research": "C6.1.0",
+  "status": "PASS_WITH_LIMITATIONS",
+  "implementation": false,
+  "algorithm": "SHA-256",
+  "entry": "D1_SOFTWARE_ARCHITECTURE.md",
+  "files": {
+    "D1_API_CONTRACT.md": {
+      "bytes": 15991,
+      "sha256": "d64b5a73b67510b97f99e32043758c686f9a3977a63fc14eaf1dd6e2b59bc9f7"
+    },
+    "D1_CODEBASE_AUDIT.md": {
+      "bytes": 105552,
+      "sha256": "a386aca979fa4acb7e233d339bd5a5c9033a4cd4f72eb6c2b8829451448fac62"
+    },
+    "D1_DATA_MODEL.md": {
+      "bytes": 3361,
+      "sha256": "94220fa9854bf8b4cf3e8894e88a29aa06a8e1e31185339d75799ac5bfe30a25"
+    },
+    "D1_DEMO_SCENARIOS.md": {
+      "bytes": 3223,
+      "sha256": "ac7506def7191c366c3a5be889bad9d5f56ee93c48a6f7e76d8b6a80529d7d1c"
+    },
+    "D1_IMPLEMENTATION_ROADMAP.md": {
+      "bytes": 3024,
+      "sha256": "1e9762298de97284ee5e4064f2c0ebe0d8b6d2661944a20c93210032a1a1680b"
+    },
+    "D1_MODULAR_PIPELINE_AUDIT.md": {
+      "bytes": 6425,
+      "sha256": "2bfea9ee336ea280955204db7e78eb23a976b1e4b5aa97b5417a835926047ed8"
+    },
+    "D1_PRODUCT_REQUIREMENTS.md": {
+      "bytes": 6917,
+      "sha256": "743f64abfa59bff03f0c922c0d36f815493e4646d0156864035621a2b498fa64"
+    },
+    "D1_RESEARCH_ARTIFACT_INTEGRATION.md": {
+      "bytes": 6399,
+      "sha256": "9a0c33477aca2fed4bfb46def9058ab8cef02fd61ed96a8ca96dc6656ee46f6c"
+    },
+    "D1_RESEARCH_WARNING_REVIEW.md": {
+      "bytes": 3485,
+      "sha256": "a700945e2ba74d66fe587232377afaa0d25ea4ca44caddb1ac2d7e16b86c0f39"
+    },
+    "D1_SECURITY_AND_PRIVACY_DESIGN.md": {
+      "bytes": 3714,
+      "sha256": "690d423639d769221f05a52be1e8c7ca022e362c0542426cb3383ef12e7f7a11"
+    },
+    "D1_SOFTWARE_ARCHITECTURE.md": {
+      "bytes": 4844,
+      "sha256": "599c9c5cbf0f7c2e33e43843ed0adbe2c4154b4050aebd33d869f36a17d87074"
+    },
+    "D1_TECHNOLOGY_STACK.md": {
+      "bytes": 2546,
+      "sha256": "aa96fe5434d33afd42bb1355a9a4f518856d6ad4520a090128d05c9bb2b2870d"
+    },
+    "D1_UI_UX_SPECIFICATION.md": {
+      "bytes": 3512,
+      "sha256": "fc1bcd990ce9ac8e4fcd25592b7d972addbc1b8eb62933af620557fde223477a"
+    },
+    "D2_BACKEND_EXECUTION_PROPOSAL.md": {
+      "bytes": 2958,
+      "sha256": "6edce1b9ba58ca6b64acc2c463d09c58e22aa4c632280b257c4807853f01c0c9"
+    }
+  }
+}

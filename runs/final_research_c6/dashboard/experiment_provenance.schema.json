@@ -1,0 +1,299 @@
+{
+  "type": "object",
+  "required": [
+    "version",
+    "topic",
+    "scope",
+    "registry",
+    "inventory",
+    "splits"
+  ],
+  "properties": {
+    "version": {
+      "const": "C6.1.0"
+    },
+    "topic": {
+      "const": "experiment_provenance"
+    },
+    "scope": {
+      "const": "Chỉ số dòng trong CSV kết quả, không phải chỉ mục khách hàng"
+    },
+    "registry": {
+      "type": "array",
+      "minItems": 954,
+      "maxItems": 954,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "phase",
+          "unit",
+          "population",
+          "task",
+          "method",
+          "seed",
+          "repeat",
+          "fold",
+          "condition",
+          "metric",
+          "value",
+          "file",
+          "line",
+          "protocol",
+          "origin",
+          "origin_line",
+          "fit_condition",
+          "result_key",
+          "file_sha256"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "phase": {
+            "type": "string",
+            "enum": [
+              "R",
+              "B4",
+              "B33-ablation",
+              "C3",
+              "C4",
+              "C52",
+              "C53"
+            ]
+          },
+          "unit": {
+            "type": "string",
+            "enum": [
+              "fit",
+              "alias",
+              "reused reconstruction",
+              "frozen probe",
+              "B2 tabular",
+              "B3.2 fitted, B3.3 scored",
+              "recovered probe",
+              "B3.2 fitted, B3.3 ablation",
+              "reuse"
+            ]
+          },
+          "population": {
+            "type": "string"
+          },
+          "task": {
+            "type": "string",
+            "enum": [
+              "geography",
+              "churn",
+              "Geographic",
+              "Age Group",
+              "Gender",
+              "Balance Group",
+              "Encoded Marital Status",
+              "Occupation",
+              "balance",
+              "age",
+              "occupation",
+              "married",
+              "gender"
+            ]
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "LR",
+              "HGB",
+              "Logistic Regression",
+              "HistGradientBoosting",
+              "PhoBERT First",
+              "PhoBERT Mean",
+              "ViDeBERTa First",
+              "ViDeBERTa Mean",
+              "XLM-R First",
+              "XLM-R Mean",
+              "mDeBERTa-v3 First",
+              "mDeBERTa-v3 Mean"
+            ]
+          },
+          "seed": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "repeat": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "fold": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "condition": {
+            "type": "string",
+            "enum": [
+              "raw",
+              "identifier-deletion",
+              "token-only",
+              "hash-only",
+              "noise-only",
+              "full",
+              "no-token",
+              "no-hash",
+              "no-noise",
+              "Raw",
+              "Full",
+              "G1",
+              "G2",
+              "G3",
+              "G4",
+              "G5",
+              "G6",
+              "V2",
+              "V1",
+              "A_20",
+              "controlled_18"
+            ]
+          },
+          "metric": {
+            "type": "string",
+            "enum": [
+              "roc_auc",
+              "macro_f1"
+            ]
+          },
+          "value": {
+            "type": "number"
+          },
+          "file": {
+            "type": "string"
+          },
+          "line": {
+            "type": "integer"
+          },
+          "protocol": {
+            "type": "string"
+          },
+          "origin": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "origin_line": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "fit_condition": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "result_key": {
+            "type": "string"
+          },
+          "file_sha256": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "inventory": {
+      "type": "array",
+      "minItems": 19,
+      "maxItems": 19,
+      "items": {
+        "type": "object",
+        "required": [
+          "phase",
+          "successful_new_fits",
+          "configs",
+          "reuse",
+          "scope",
+          "evidence",
+          "protocol"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "phase": {
+            "type": "string",
+            "enum": [
+              "Reconstruction",
+              "B1",
+              "B1.1",
+              "B2",
+              "B3",
+              "B3.1",
+              "B3.2",
+              "B3.3",
+              "B3.4",
+              "B3.4.1",
+              "Geographic Frozen",
+              "B4",
+              "C1–C2",
+              "C3",
+              "C4",
+              "C5.1",
+              "C5.2",
+              "C5.3",
+              "C6"
+            ]
+          },
+          "successful_new_fits": {
+            "type": "integer"
+          },
+          "configs": {
+            "type": "integer"
+          },
+          "reuse": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "string"
+          },
+          "protocol": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "splits": {
+      "type": "array",
+      "minItems": 15,
+      "maxItems": 15,
+      "items": {
+        "type": "object",
+        "required": [
+          "repeat",
+          "fold",
+          "sha256"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "repeat": {
+            "type": "integer"
+          },
+          "fold": {
+            "type": "integer"
+          },
+          "sha256": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false,
+  "title": "experiment_provenance",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

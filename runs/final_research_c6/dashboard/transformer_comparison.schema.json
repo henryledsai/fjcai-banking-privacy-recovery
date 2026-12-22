@@ -1,0 +1,250 @@
+{
+  "type": "object",
+  "required": [
+    "version",
+    "topic",
+    "scope",
+    "scores",
+    "contrasts",
+    "forward"
+  ],
+  "properties": {
+    "version": {
+      "const": "C6.1.0"
+    },
+    "topic": {
+      "const": "transformer_comparison"
+    },
+    "scope": {
+      "const": "Encoder đóng băng và probe, không gộp fine-tuning"
+    },
+    "scores": {
+      "type": "array",
+      "minItems": 96,
+      "maxItems": 96,
+      "items": {
+        "type": "object",
+        "required": [
+          "target",
+          "method",
+          "condition",
+          "family",
+          "pooling",
+          "method_type",
+          "primary_metric",
+          "bootstrap_repetitions",
+          "mean",
+          "std",
+          "min",
+          "max",
+          "n_seeds",
+          "rank",
+          "majority",
+          "random_train_prior",
+          "reference",
+          "gap",
+          "below_reference"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "target": {
+            "type": "string",
+            "enum": [
+              "Age Group",
+              "Balance Group",
+              "Encoded Marital Status",
+              "Gender",
+              "Geographic",
+              "Occupation"
+            ]
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "PhoBERT First",
+              "PhoBERT Mean",
+              "ViDeBERTa First",
+              "ViDeBERTa Mean",
+              "XLM-R First",
+              "XLM-R Mean",
+              "mDeBERTa-v3 First",
+              "mDeBERTa-v3 Mean"
+            ]
+          },
+          "condition": {
+            "type": "string",
+            "enum": [
+              "Full",
+              "Raw"
+            ]
+          },
+          "family": {
+            "type": "string"
+          },
+          "pooling": {
+            "type": "string"
+          },
+          "method_type": {
+            "type": "string"
+          },
+          "primary_metric": {
+            "type": "string",
+            "enum": [
+              "roc_auc",
+              "macro_f1"
+            ]
+          },
+          "bootstrap_repetitions": {
+            "type": "integer"
+          },
+          "mean": {
+            "type": "number"
+          },
+          "std": {
+            "type": "number"
+          },
+          "min": {
+            "type": "number"
+          },
+          "max": {
+            "type": "number"
+          },
+          "n_seeds": {
+            "type": "integer"
+          },
+          "rank": {
+            "type": "integer"
+          },
+          "majority": {
+            "type": "number"
+          },
+          "random_train_prior": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "reference": {
+            "type": "number"
+          },
+          "gap": {
+            "type": "number"
+          },
+          "below_reference": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "contrasts": {
+      "type": "array",
+      "minItems": 132,
+      "maxItems": 132,
+      "items": {
+        "type": "object",
+        "required": [
+          "target",
+          "condition",
+          "metric",
+          "comparison",
+          "left_mean",
+          "right_mean",
+          "difference",
+          "n_seeds"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "target": {
+            "type": "string",
+            "enum": [
+              "Geographic",
+              "Gender",
+              "Age Group",
+              "Encoded Marital Status",
+              "Occupation",
+              "Balance Group"
+            ]
+          },
+          "condition": {
+            "type": "string",
+            "enum": [
+              "Raw",
+              "Full"
+            ]
+          },
+          "metric": {
+            "type": "string",
+            "enum": [
+              "roc_auc",
+              "macro_f1"
+            ]
+          },
+          "comparison": {
+            "type": "string",
+            "enum": [
+              "HGB - LR",
+              "PhoBERT - ViDeBERTa / First",
+              "XLM-R - mDeBERTa-v3 / First",
+              "Vietnamese - multilingual / First",
+              "PhoBERT - ViDeBERTa / Mean",
+              "XLM-R - mDeBERTa-v3 / Mean",
+              "Vietnamese - multilingual / Mean",
+              "PhoBERT / Mean - First",
+              "ViDeBERTa / Mean - First",
+              "XLM-R / Mean - First",
+              "mDeBERTa-v3 / Mean - First"
+            ]
+          },
+          "left_mean": {
+            "type": "number"
+          },
+          "right_mean": {
+            "type": "number"
+          },
+          "difference": {
+            "type": "number"
+          },
+          "n_seeds": {
+            "type": "integer"
+          }
+        }
+      }
+    },
+    "forward": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": [
+          "family",
+          "forward_s",
+          "representations",
+          "peak_ram_mib",
+          "reserved_mib"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "family": {
+            "type": "string"
+          },
+          "forward_s": {
+            "type": "number"
+          },
+          "representations": {
+            "type": "integer"
+          },
+          "peak_ram_mib": {
+            "type": "number"
+          },
+          "reserved_mib": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false,
+  "title": "transformer_comparison",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

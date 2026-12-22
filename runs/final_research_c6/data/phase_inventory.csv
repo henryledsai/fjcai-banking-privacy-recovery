@@ -1,0 +1,20 @@
+﻿phase,successful_new_fits,configs,reuse,scope,evidence,protocol
+Reconstruction,60,108,48 alias,test,reconstruction_108,Reconstruction V2
+B1,0,0,"pilot cục bộ dừng, 24 tham chiếu không nhập",audit,MULTI_ATTRIBUTE_B1_AUDIT.md,B1
+B1.1,24,24,pilot không lưu pipeline,validation,MULTI_ATTRIBUTE_B1_1_REPORT.md,B1.1
+B2,24,24,"fit lại, không nhập điểm pilot",test,MULTI_ATTRIBUTE_B2_OFFICIAL_REPORT.md,B2
+B3,96,96,"probe đóng băng, hai pooling",test,MULTI_ATTRIBUTE_B3_OFFICIAL_REPORT.md,B3
+B3.1,0,0,kiểm khả thi,audit,EXTENDED_ATTRIBUTE_FEASIBILITY_REPORT.md,B3.1
+B3.2,48,48,36 chính và 12 ablation pilot,validation,EXTENDED_ATTRIBUTE_B3_2_PILOT_REPORT.md,B3.2
+B3.3,0,48,"dùng 48 pipeline B3.2, 12 ablation riêng",test,EXTENDED_ATTRIBUTE_B3_3_OFFICIAL_REPORT.md,B3.3
+B3.4,134,134,10 lượt lỗi riêng ngoài 134,test,EXTENDED_ATTRIBUTE_B3_4_OFFICIAL_REPORT.md,B3.4
+B3.4.1,10,10,"thay 10 lỗi, 9 cặp liên quan",test,EXTENDED_ATTRIBUTE_B3_4_1_RECOVERY_REPORT.md,Recovery V2
+Geographic Frozen,48,48,4 encoder × 2 pooling × 2 điều kiện × 3 seed,test,TRANSFORMER_COMPARISON_PROTOCOL.md,Frozen original / V2
+B4,0,360,"tổng hợp, 180 cặp, 12 ablation ngoài",test,v1_360,B4
+C1–C2,0,108,"đọc lại reconstruction, 6 điểm ghép",test đã lưu,c1_2_privacy_utility_6,C1–C2
+C3,120,126,6 dùng lại B3.3,validation,c3_summary,C3
+C4,12,48,36 từ C3,validation,c4_privacy_utility_summary,C4
+C5.1,0,0,kiểm toán thiết kế,audit,C5_1_DATA_INDEPENDENCE_AUDIT.md,C5.1
+C5.2,120,120,"60 cặp, hai chính sách",outer,c52_fold_summary,C5.2
+C5.3,150,180,"30 địa lý từ C5.2, phơi lộ riêng không fit",outer,c53_primary,C5.3
+C6,0,0,tổng hợp đóng băng,audit,evidence_registry,C6.1.0

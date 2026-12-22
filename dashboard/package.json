@@ -1,0 +1,44 @@
+{
+  "name": "bankprivacy-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@radix-ui/react-slot": "1.5.4",
+    "@types/katex": "0.16.8",
+    "ajv": "8.20.0",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "echarts": "6.1.0",
+    "katex": "0.19.1",
+    "lucide-react": "1.94.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwind-merge": "3.7.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.3",
+    "playwright": "1.66.1",
+    "prettier": "3.10.3",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3",
+    "vitest": "4.1.12"
+  },
+  "scripts": {
+    "data": "node scripts/import.mjs",
+    "dev": "npm run data && next dev --webpack -H 127.0.0.1",
+    "build": "npm run data && next build --webpack && node scripts/export.mjs",
+    "lint": "eslint src scripts tests",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "preview": "node scripts/serve.mjs",
+    "smoke": "node tests/browser.mjs && node tests/inference.mjs && node tests/explore.mjs && node tests/final.mjs"
+  }
+}

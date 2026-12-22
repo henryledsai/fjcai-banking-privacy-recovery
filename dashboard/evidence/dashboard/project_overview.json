@@ -1,0 +1,192 @@
+{
+  "version": "C6.1.0",
+  "topic": "project_overview",
+  "scope": "C6 · Phạm vi nghiên cứu, không cộng các giai đoạn",
+  "overview": [
+    {
+      "title": "A Modular Banking Privacy Pipeline with Controlled Attribute-Inference Evaluation",
+      "version": "C6.1.0",
+      "architecture": "Modular Pipeline",
+      "modules": 8,
+      "benchmark": 360,
+      "pairs": 180,
+      "ablation": 12,
+      "matched": 47,
+      "reference_cells": 122,
+      "independent_confirmation": false
+    }
+  ],
+  "inventory": [
+    {
+      "phase": "Reconstruction",
+      "successful_new_fits": 60,
+      "configs": 108,
+      "reuse": "48 alias",
+      "scope": "test",
+      "evidence": "reconstruction_108",
+      "protocol": "Reconstruction V2"
+    },
+    {
+      "phase": "B1",
+      "successful_new_fits": 0,
+      "configs": 0,
+      "reuse": "pilot cục bộ dừng, 24 tham chiếu không nhập",
+      "scope": "audit",
+      "evidence": "MULTI_ATTRIBUTE_B1_AUDIT.md",
+      "protocol": "B1"
+    },
+    {
+      "phase": "B1.1",
+      "successful_new_fits": 24,
+      "configs": 24,
+      "reuse": "pilot không lưu pipeline",
+      "scope": "validation",
+      "evidence": "MULTI_ATTRIBUTE_B1_1_REPORT.md",
+      "protocol": "B1.1"
+    },
+    {
+      "phase": "B2",
+      "successful_new_fits": 24,
+      "configs": 24,
+      "reuse": "fit lại, không nhập điểm pilot",
+      "scope": "test",
+      "evidence": "MULTI_ATTRIBUTE_B2_OFFICIAL_REPORT.md",
+      "protocol": "B2"
+    },
+    {
+      "phase": "B3",
+      "successful_new_fits": 96,
+      "configs": 96,
+      "reuse": "probe đóng băng, hai pooling",
+      "scope": "test",
+      "evidence": "MULTI_ATTRIBUTE_B3_OFFICIAL_REPORT.md",
+      "protocol": "B3"
+    },
+    {
+      "phase": "B3.1",
+      "successful_new_fits": 0,
+      "configs": 0,
+      "reuse": "kiểm khả thi",
+      "scope": "audit",
+      "evidence": "EXTENDED_ATTRIBUTE_FEASIBILITY_REPORT.md",
+      "protocol": "B3.1"
+    },
+    {
+      "phase": "B3.2",
+      "successful_new_fits": 48,
+      "configs": 48,
+      "reuse": "36 chính và 12 ablation pilot",
+      "scope": "validation",
+      "evidence": "EXTENDED_ATTRIBUTE_B3_2_PILOT_REPORT.md",
+      "protocol": "B3.2"
+    },
+    {
+      "phase": "B3.3",
+      "successful_new_fits": 0,
+      "configs": 48,
+      "reuse": "dùng 48 pipeline B3.2, 12 ablation riêng",
+      "scope": "test",
+      "evidence": "EXTENDED_ATTRIBUTE_B3_3_OFFICIAL_REPORT.md",
+      "protocol": "B3.3"
+    },
+    {
+      "phase": "B3.4",
+      "successful_new_fits": 134,
+      "configs": 134,
+      "reuse": "10 lượt lỗi riêng ngoài 134",
+      "scope": "test",
+      "evidence": "EXTENDED_ATTRIBUTE_B3_4_OFFICIAL_REPORT.md",
+      "protocol": "B3.4"
+    },
+    {
+      "phase": "B3.4.1",
+      "successful_new_fits": 10,
+      "configs": 10,
+      "reuse": "thay 10 lỗi, 9 cặp liên quan",
+      "scope": "test",
+      "evidence": "EXTENDED_ATTRIBUTE_B3_4_1_RECOVERY_REPORT.md",
+      "protocol": "Recovery V2"
+    },
+    {
+      "phase": "Geographic Frozen",
+      "successful_new_fits": 48,
+      "configs": 48,
+      "reuse": "4 encoder × 2 pooling × 2 điều kiện × 3 seed",
+      "scope": "test",
+      "evidence": "TRANSFORMER_COMPARISON_PROTOCOL.md",
+      "protocol": "Frozen original / V2"
+    },
+    {
+      "phase": "B4",
+      "successful_new_fits": 0,
+      "configs": 360,
+      "reuse": "tổng hợp, 180 cặp, 12 ablation ngoài",
+      "scope": "test",
+      "evidence": "v1_360",
+      "protocol": "B4"
+    },
+    {
+      "phase": "C1–C2",
+      "successful_new_fits": 0,
+      "configs": 108,
+      "reuse": "đọc lại reconstruction, 6 điểm ghép",
+      "scope": "test đã lưu",
+      "evidence": "c1_2_privacy_utility_6",
+      "protocol": "C1–C2"
+    },
+    {
+      "phase": "C3",
+      "successful_new_fits": 120,
+      "configs": 126,
+      "reuse": "6 dùng lại B3.3",
+      "scope": "validation",
+      "evidence": "c3_summary",
+      "protocol": "C3"
+    },
+    {
+      "phase": "C4",
+      "successful_new_fits": 12,
+      "configs": 48,
+      "reuse": "36 từ C3",
+      "scope": "validation",
+      "evidence": "c4_privacy_utility_summary",
+      "protocol": "C4"
+    },
+    {
+      "phase": "C5.1",
+      "successful_new_fits": 0,
+      "configs": 0,
+      "reuse": "kiểm toán thiết kế",
+      "scope": "audit",
+      "evidence": "C5_1_DATA_INDEPENDENCE_AUDIT.md",
+      "protocol": "C5.1"
+    },
+    {
+      "phase": "C5.2",
+      "successful_new_fits": 120,
+      "configs": 120,
+      "reuse": "60 cặp, hai chính sách",
+      "scope": "outer",
+      "evidence": "c52_fold_summary",
+      "protocol": "C5.2"
+    },
+    {
+      "phase": "C5.3",
+      "successful_new_fits": 150,
+      "configs": 180,
+      "reuse": "30 địa lý từ C5.2, phơi lộ riêng không fit",
+      "scope": "outer",
+      "evidence": "c53_primary",
+      "protocol": "C5.3"
+    },
+    {
+      "phase": "C6",
+      "successful_new_fits": 0,
+      "configs": 0,
+      "reuse": "tổng hợp đóng băng",
+      "scope": "audit",
+      "evidence": "evidence_registry",
+      "protocol": "C6.1.0"
+    }
+  ]
+}

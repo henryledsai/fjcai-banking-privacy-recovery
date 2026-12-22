@@ -1,0 +1,21 @@
+﻿field,sources,transform,provenance,controlled_18,V2_20
+credit_sco,credit_sco,Gaussian 0.01,CSV source,True,True
+balance,balance,Gaussian 0.01,CSV source,False,True
+monthly_ir,monthly_ir,Gaussian 0.01,CSV source,True,True
+tenure_ye,tenure_ye,unchanged,CSV source,True,True
+nums_card,nums_card,unchanged,CSV source,True,True
+nums_service,nums_service,unchanged,CSV source,True,True
+active_member,active_member,unchanged,CSV source,True,True
+last_active_date,last_active_date,epoch_days,CSV source,True,True
+last_transaction_month,last_transaction_month,unchanged,CSV source,True,True
+created_date,created_date,epoch_days,CSV source,True,True
+customer_segment,customer_segment,unchanged,unknown,True,True
+engagement_score,engagement_score,unchanged,unknown,True,True
+loyalty_level,loyalty_level,unchanged,unknown,True,True
+digital_behavior,digital_behavior,unchanged,unknown,True,True
+risk_score,risk_score,Gaussian 0.01,CSV source,True,True
+risk_segment,risk_segment,unchanged,unknown,True,True
+cluster_group,cluster_group,unchanged,unknown,True,True
+balance_income_ratio,balance|monthly_ir,derived,known computation,False,True
+customer_value_score,engagement_score|credit_sco|tenure_ye,derived,known computation,True,True
+risk_credit_ratio,risk_score|credit_sco,derived,known computation,True,True

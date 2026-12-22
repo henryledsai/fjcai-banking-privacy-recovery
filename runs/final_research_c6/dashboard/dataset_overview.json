@@ -1,0 +1,26 @@
+{
+  "version": "C6.1.0",
+  "topic": "dataset_overview",
+  "scope": "Nguồn tổng hợp và tập con đủ điều kiện",
+  "dataset": [
+    {
+      "rows": 80000,
+      "fields": 26,
+      "missing": 0,
+      "duplicates": 0,
+      "unique_ids": 80000,
+      "geo_positive": 40148,
+      "churn_positive": 14400,
+      "names": 5100,
+      "addresses": 16,
+      "sha256": "a5f4fed25cef97024b257c79be72651bc16fada2df1a395b8a4a8b0ba889db40",
+      "split_sha256": "65ad70554acf6d4cc88ffc970debf62f47c09ffc3f3b1abf10c12931835db2ab",
+      "synthetic": true,
+      "excluded_test_union": 38990,
+      "eligible": 41010,
+      "train": 24606,
+      "inner": 8202,
+      "outer": 8202
+    }
+  ]
+}

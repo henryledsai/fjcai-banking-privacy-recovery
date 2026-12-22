@@ -1,0 +1,601 @@
+{
+  "type": "object",
+  "required": [
+    "version",
+    "topic",
+    "scope",
+    "results",
+    "pairs",
+    "ablation"
+  ],
+  "properties": {
+    "version": {
+      "const": "C6.1.0"
+    },
+    "topic": {
+      "const": "v1_benchmark"
+    },
+    "scope": {
+      "const": "B4 test theo seed, ablation tách riêng"
+    },
+    "results": {
+      "type": "array",
+      "minItems": 360,
+      "maxItems": 360,
+      "items": {
+        "type": "object",
+        "required": [
+          "target",
+          "method",
+          "condition",
+          "seed",
+          "family",
+          "pooling",
+          "method_type",
+          "source_phase",
+          "source_file",
+          "source_line",
+          "protocol_version",
+          "protocol",
+          "feature_schema",
+          "target_definition",
+          "primary_metric",
+          "score",
+          "audit_status",
+          "recovered",
+          "max_iter",
+          "n_iter",
+          "fit_seconds",
+          "bootstrap_repetitions",
+          "threshold",
+          "accuracy",
+          "precision",
+          "recall",
+          "f1",
+          "balanced_accuracy",
+          "roc_auc",
+          "ap",
+          "pr_auc",
+          "brier",
+          "tn",
+          "fp",
+          "fn",
+          "tp",
+          "predicted_positive_rate",
+          "probability_std",
+          "log_loss",
+          "distinct_probabilities",
+          "prevalence",
+          "p1_q0",
+          "p1_q5",
+          "p1_q25",
+          "p1_q50",
+          "p1_q75",
+          "p1_q95",
+          "p1_q100",
+          "macro_precision",
+          "macro_recall",
+          "macro_f1",
+          "weighted_f1",
+          "auc_ovr_macro",
+          "collapse",
+          "missing_predictions",
+          "max_probability_variance"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "target": {
+            "type": "string",
+            "enum": [
+              "Geographic",
+              "Age Group",
+              "Gender",
+              "Balance Group",
+              "Encoded Marital Status",
+              "Occupation"
+            ]
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "Logistic Regression",
+              "HistGradientBoosting",
+              "PhoBERT First",
+              "PhoBERT Mean",
+              "ViDeBERTa First",
+              "ViDeBERTa Mean",
+              "XLM-R First",
+              "XLM-R Mean",
+              "mDeBERTa-v3 First",
+              "mDeBERTa-v3 Mean"
+            ]
+          },
+          "condition": {
+            "type": "string",
+            "enum": [
+              "Raw",
+              "Full"
+            ]
+          },
+          "seed": {
+            "type": "integer"
+          },
+          "family": {
+            "type": "string"
+          },
+          "pooling": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "method_type": {
+            "type": "string"
+          },
+          "source_phase": {
+            "type": "string"
+          },
+          "source_file": {
+            "type": "string"
+          },
+          "source_line": {
+            "type": "integer"
+          },
+          "protocol_version": {
+            "type": "string",
+            "enum": [
+              "Reconstruction V2",
+              "Frozen original",
+              "Frozen V2",
+              "B2",
+              "B3",
+              "B3 / mDeBERTa V2",
+              "B3.3",
+              "B3.4",
+              "B3.4 / mDeBERTa V2",
+              "Recovery V2"
+            ]
+          },
+          "protocol": {
+            "type": "string"
+          },
+          "feature_schema": {
+            "type": "string"
+          },
+          "target_definition": {
+            "type": "string"
+          },
+          "primary_metric": {
+            "type": "string",
+            "enum": [
+              "roc_auc",
+              "macro_f1"
+            ]
+          },
+          "score": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "audit_status": {
+            "type": "string"
+          },
+          "recovered": {
+            "type": "boolean"
+          },
+          "max_iter": {
+            "type": "integer"
+          },
+          "n_iter": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "fit_seconds": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "bootstrap_repetitions": {
+            "type": "integer"
+          },
+          "threshold": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "accuracy": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "precision": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "recall": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "f1": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "balanced_accuracy": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "roc_auc": {
+            "type": [
+              "null",
+              "number"
+            ],
+            "minimum": 0,
+            "maximum": 1
+          },
+          "ap": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "pr_auc": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "brier": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "tn": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "fp": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "fn": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "tp": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "predicted_positive_rate": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "probability_std": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "log_loss": {
+            "type": "number"
+          },
+          "distinct_probabilities": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "prevalence": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "p1_q0": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "p1_q5": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "p1_q25": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "p1_q50": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "p1_q75": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "p1_q95": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "p1_q100": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "macro_precision": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "macro_recall": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "macro_f1": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "weighted_f1": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "auc_ovr_macro": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "collapse": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "missing_predictions": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "max_probability_variance": {
+            "type": [
+              "null",
+              "number"
+            ]
+          }
+        }
+      }
+    },
+    "pairs": {
+      "type": "array",
+      "minItems": 180,
+      "maxItems": 180,
+      "items": {
+        "type": "object",
+        "required": [
+          "target",
+          "method",
+          "seed",
+          "source_ci",
+          "source_line",
+          "delta",
+          "lower",
+          "upper",
+          "ci_class",
+          "bootstrap_method",
+          "source_protocol",
+          "Full",
+          "Raw",
+          "family",
+          "pooling",
+          "method_type",
+          "primary_metric",
+          "bootstrap_repetitions",
+          "Raw_source",
+          "Raw_version",
+          "Full_source",
+          "Full_version",
+          "recomputed_delta",
+          "recovery_pair"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "target": {
+            "type": "string",
+            "enum": [
+              "Geographic",
+              "Age Group",
+              "Gender",
+              "Encoded Marital Status",
+              "Occupation",
+              "Balance Group"
+            ]
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "Logistic Regression",
+              "HistGradientBoosting",
+              "PhoBERT First",
+              "PhoBERT Mean",
+              "ViDeBERTa First",
+              "ViDeBERTa Mean",
+              "XLM-R First",
+              "XLM-R Mean",
+              "mDeBERTa-v3 First",
+              "mDeBERTa-v3 Mean"
+            ]
+          },
+          "seed": {
+            "type": "integer"
+          },
+          "source_ci": {
+            "type": "string"
+          },
+          "source_line": {
+            "type": "integer"
+          },
+          "delta": {
+            "type": "number"
+          },
+          "lower": {
+            "type": "number"
+          },
+          "upper": {
+            "type": "number"
+          },
+          "ci_class": {
+            "type": "string"
+          },
+          "bootstrap_method": {
+            "type": "string"
+          },
+          "source_protocol": {
+            "type": "string"
+          },
+          "Full": {
+            "type": "number"
+          },
+          "Raw": {
+            "type": "number"
+          },
+          "family": {
+            "type": "string"
+          },
+          "pooling": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "method_type": {
+            "type": "string"
+          },
+          "primary_metric": {
+            "type": "string",
+            "enum": [
+              "roc_auc",
+              "macro_f1"
+            ]
+          },
+          "bootstrap_repetitions": {
+            "type": "integer"
+          },
+          "Raw_source": {
+            "type": "string"
+          },
+          "Raw_version": {
+            "type": "string"
+          },
+          "Full_source": {
+            "type": "string"
+          },
+          "Full_version": {
+            "type": "string"
+          },
+          "recomputed_delta": {
+            "type": "number"
+          },
+          "recovery_pair": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "ablation": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": [
+          "model",
+          "condition",
+          "without_mean",
+          "without_sd",
+          "with_minus_without",
+          "difference_sd",
+          "n_seeds",
+          "with_mean"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "model": {
+            "type": "string",
+            "enum": [
+              "HGB",
+              "LR"
+            ]
+          },
+          "condition": {
+            "type": "string",
+            "enum": [
+              "full",
+              "raw"
+            ]
+          },
+          "without_mean": {
+            "type": "number"
+          },
+          "without_sd": {
+            "type": "number"
+          },
+          "with_minus_without": {
+            "type": "number"
+          },
+          "difference_sd": {
+            "type": "number"
+          },
+          "n_seeds": {
+            "type": "integer"
+          },
+          "with_mean": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false,
+  "title": "v1_benchmark",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

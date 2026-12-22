@@ -1,0 +1,131 @@
+{
+  "type": "object",
+  "required": [
+    "version",
+    "topic",
+    "scope",
+    "modules",
+    "release",
+    "controlled"
+  ],
+  "properties": {
+    "version": {
+      "const": "C6.1.0"
+    },
+    "topic": {
+      "const": "modular_pipeline_architecture"
+    },
+    "scope": {
+      "const": "Các trách nhiệm theo thứ tự, lý do loại nguồn"
+    },
+    "modules": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "required": [
+          "position",
+          "module",
+          "candidate"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "position": {
+            "type": "integer"
+          },
+          "module": {
+            "type": "string"
+          },
+          "candidate": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "release": {
+      "type": "array",
+      "minItems": 31,
+      "maxItems": 31,
+      "items": {
+        "type": "object",
+        "required": [
+          "field",
+          "provenance",
+          "parents",
+          "Full",
+          "G1",
+          "G2",
+          "V2"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "field": {
+            "type": "string"
+          },
+          "provenance": {
+            "type": "string"
+          },
+          "parents": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "Full": {
+            "type": "string"
+          },
+          "G1": {
+            "type": "string"
+          },
+          "G2": {
+            "type": "string"
+          },
+          "V2": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "controlled": {
+      "type": "array",
+      "minItems": 20,
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "required": [
+          "field",
+          "sources",
+          "transform",
+          "provenance",
+          "controlled_18",
+          "V2_20"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "field": {
+            "type": "string"
+          },
+          "sources": {
+            "type": "string"
+          },
+          "transform": {
+            "type": "string"
+          },
+          "provenance": {
+            "type": "string"
+          },
+          "controlled_18": {
+            "type": "boolean"
+          },
+          "V2_20": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false,
+  "title": "modular_pipeline_architecture",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

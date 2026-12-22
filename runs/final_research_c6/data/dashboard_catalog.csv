@@ -1,0 +1,38 @@
+﻿topic,section,count,source
+project_overview,overview,1,C6 audit
+project_overview,inventory,19,phase_inventory
+dataset_overview,dataset,1,audit/dataset.json
+modular_pipeline_architecture,modules,8,modules
+modular_pipeline_architecture,release,31,c4_feature_release_matrix
+modular_pipeline_architecture,controlled,20,c53_lineage
+v1_benchmark,results,360,v1_360
+v1_benchmark,pairs,180,paired_main_180
+v1_benchmark,ablation,4,ablation_summary
+six_attribute_evaluation,scores,120,summary_120
+six_attribute_evaluation,paired,60,paired_summary_60
+six_attribute_evaluation,schemas,92,schemas
+transformer_comparison,scores,96,summary_120 Frozen
+transformer_comparison,contrasts,132,b4_method_contrasts
+transformer_comparison,forward,4,b4_cost
+privacy_utility_analysis,test,6,c1_2_privacy_utility_6
+privacy_utility_analysis,components,32,c1_2_component_summary
+privacy_utility_analysis,diagnostic,42,c3_summary
+v1_vs_v2,validation,8,c4_privacy_utility_summary
+v1_vs_v2,outer,60,c52_fold_summary
+v1_vs_v2,ci,24,c52_bootstrap_intervals
+v1_vs_v2,transitions,12,c52_transitions_mean
+v1_vs_v2,pareto,2,pareto
+v1_vs_v2,comparability,26,comparability
+residual_privacy_assessment,primary,30,c53_primary
+residual_privacy_assessment,secondary,30,residual_secondary
+residual_privacy_assessment,classes,110,c53_class_summary
+residual_privacy_assessment,proxy,160,c53_proxy_summary
+direct_balance_exposure,folds,15,c53_direct_balance
+direct_balance_exposure,distance,90,"c53_distance, right null = open upper bound"
+direct_balance_exposure,statistics,18,c53_bootstrap_intervals direct excluding flagged Spearman
+operational_cost,cost,20,c52_cost_summary
+scientific_limitations,claims,21,claims
+scientific_limitations,flagged_intervals,7,interval_flags
+experiment_provenance,registry,954,evidence_registry
+experiment_provenance,inventory,19,phase_inventory
+experiment_provenance,splits,15,fold_fingerprints

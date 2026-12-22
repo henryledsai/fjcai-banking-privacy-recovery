@@ -1,0 +1,7 @@
+# Kiểm toán B3.4 · partial
+
+[Biên bản](runs/extended_attribute_b3_4/audit.json) và [manifest](runs/extended_attribute_b3_4/manifest.json). SHA-256 khóa `21dbdc9b7b75c361eadd40fea51793a7d04b0c8c827fb18dd0ded921dd4d16bf`. Xác minh nguồn 216 lượt chính, 12 ablation và các CI trước sau. Đối chiếu thứ tự, schema, nhãn, biến đổi bảo vệ, checksum checkpoint, tokenizer, ma trận và hash backbone. [Chẩn đoán](runs/extended_attribute_b3_4/serialization_diagnostics.csv) ghi độ dài 35–101, UNK tối đa 0.00000759, số dòng nhập chung tối đa 0, không cắt. Có 48 lượt forward, 96 ma trận. [Hội tụ](runs/extended_attribute_b3_4/convergence.csv) từ 190.0 đến 2588.0 vòng trong các probe đạt.
+
+Xác minh lại pipeline, tham số scaler, thứ tự lớp và xác suất validation. Kiểm tra 48 ngưỡng trước test, khóa mô hình riêng. Đối chiếu logits từ hệ số, tính lại chỉ số bằng ma trận nhầm lẫn và thứ hạng, kiểm tra miền và chuẩn hóa. 2144000 dòng validation và 2144000 dòng test, 134 khóa duy nhất. [Cặp chính](runs/extended_attribute_b3_4/paired_main_72.csv) gồm 63 hiệu, [phụ](runs/extended_attribute_b3_4/paired_secondary.csv) gồm 39 hiệu. Lấy mẫu lại độc lập bằng chỉ số số nguyên và cộng dồn trọng số theo điểm âm. Sai lệch bootstrap cực đại 0.0. Khóa thiếu hoặc không đạt được ghi trong audit.json.
+
+Khác biệt kỹ thuật cần lưu ý gồm cảnh báo regex ViDeBERTa, ngoại lệ số học của mDeBERTa và giới hạn vòng V2. Xem [nhật ký](runs/extended_attribute_b3_4/error.log) và [tài nguyên](runs/extended_attribute_b3_4/gpu_monitoring.csv).

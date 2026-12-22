@@ -1,0 +1,490 @@
+{
+  "version": "C6.1.0",
+  "topic": "modular_pipeline_architecture",
+  "scope": "Các trách nhiệm theo thứ tự, lý do loại nguồn",
+  "modules": [
+    {
+      "position": 1,
+      "module": "Kiểm tra dữ liệu và SHA-256",
+      "candidate": "Giữ trách nhiệm"
+    },
+    {
+      "position": 2,
+      "module": "Chính sách PII theo trường",
+      "candidate": "Chỉ cho phép 17 nguồn"
+    },
+    {
+      "position": 3,
+      "module": "Token hóa nhất quán 128 bit",
+      "candidate": "Không tạo token"
+    },
+    {
+      "position": 4,
+      "module": "Băm định danh theo cột và loại khóa",
+      "candidate": "Loại ID và digest trước learner"
+    },
+    {
+      "position": 5,
+      "module": "Nhiễu nhân Gaussian",
+      "candidate": "Giữ trách nhiệm"
+    },
+    {
+      "position": 6,
+      "module": "Tạo đặc trưng",
+      "candidate": "Giữ trách nhiệm"
+    },
+    {
+      "position": 7,
+      "module": "Đánh giá mô hình",
+      "candidate": "Giữ trách nhiệm"
+    },
+    {
+      "position": 8,
+      "module": "Tổng hợp và báo cáo",
+      "candidate": "Giữ trách nhiệm"
+    }
+  ],
+  "release": [
+    {
+      "field": "full_name",
+      "provenance": "CSV, generator unavailable",
+      "parents": null,
+      "Full": "token",
+      "G1": "absent",
+      "G2": "token",
+      "V2": "absent"
+    },
+    {
+      "field": "credit_sco",
+      "provenance": "CSV, generator unavailable",
+      "parents": null,
+      "Full": "noise",
+      "G1": "noise",
+      "G2": "noise",
+      "V2": "noise"
+    },
+    {
+      "field": "gender",
+      "provenance": "CSV, generator unavailable",
+      "parents": null,
+      "Full": "retained",
+      "G1": "retained",
+      "G2": "absent",
+      "V2": "absent"
+    },
+    {
+      "field": "age",
+      "provenance": "CSV, generator unavailable",
+      "parents": null,
+      "Full": "retained",
+      "G1": "retained",
+      "G2": "absent",
+      "V2": "absent"
+    },
+    {
+      "field": "occupation",
+      "provenance": "CSV, generator unavailable",
+      "parents": null,
+      "Full": "retained",
+      "G1": "retained",
+      "G2": "absent",
+      "V2": "absent"
+    },
+    {
+      "field": "balance",
+      "provenance": "CSV, generator unavailable",
+      "parents": null,
+      "Full": "noise",
+      "G1": "noise",
+      "G2": "noise",
+      "V2": "noise"
+    },
+    {
+      "field": "monthly_ir",
+      "provenance": "CSV, generator unavailable",
+      "parents": null,
+      "Full": "noise",
+      "G1": "noise",
+      "G2": "noise",
+      "V2": "noise"
+    },
+    {
+      "field": "address",
+      "provenance": "CSV, generator unavailable",
+      "parents": null,
+      "Full": "token",
+      "G1": "absent",
+      "G2": "token",
+      "V2": "absent"
+    },
+    {
+      "field": "tenure_ye",
+      "provenance": "CSV, generator unavailable",
+      "parents": null,
+      "Full": "retained",
+      "G1": "retained",
+      "G2": "retained",
+      "V2": "retained"
+    },
+    {
+      "field": "married",
+      "provenance": "CSV, generator unavailable",
+      "parents": null,
+      "Full": "retained",
+      "G1": "retained",
+      "G2": "absent",
+      "V2": "absent"
+    },
+    {
+      "field": "nums_card",
+      "provenance": "CSV, generator unavailable",
+      "parents": null,
+      "Full": "retained",
+      "G1": "retained",
+      "G2": "retained",
+      "V2": "retained"
+    },
+    {
+      "field": "nums_service",
+      "provenance": "CSV, generator unavailable",
+      "parents": null,
+      "Full": "retained",
+      "G1": "retained",
+      "G2": "retained",
+      "V2": "retained"
+    },
+    {
+      "field": "active_member",
+      "provenance": "CSV, generator unavailable",
+      "parents": null,
+      "Full": "retained",
+      "G1": "retained",
+      "G2": "retained",
+      "V2": "retained"
+    },
+    {
+      "field": "last_active_date",
+      "provenance": "CSV, generator unavailable",
+      "parents": null,
+      "Full": "epoch days",
+      "G1": "epoch days",
+      "G2": "epoch days",
+      "V2": "epoch days"
+    },
+    {
+      "field": "last_transaction_month",
+      "provenance": "CSV, generator unavailable",
+      "parents": null,
+      "Full": "retained",
+      "G1": "retained",
+      "G2": "retained",
+      "V2": "retained"
+    },
+    {
+      "field": "created_date",
+      "provenance": "CSV, generator unavailable",
+      "parents": null,
+      "Full": "epoch days",
+      "G1": "epoch days",
+      "G2": "epoch days",
+      "V2": "epoch days"
+    },
+    {
+      "field": "customer_segment",
+      "provenance": "unknown provenance",
+      "parents": null,
+      "Full": "retained",
+      "G1": "retained",
+      "G2": "retained",
+      "V2": "retained"
+    },
+    {
+      "field": "engagement_score",
+      "provenance": "unknown provenance",
+      "parents": null,
+      "Full": "retained",
+      "G1": "retained",
+      "G2": "retained",
+      "V2": "retained"
+    },
+    {
+      "field": "loyalty_level",
+      "provenance": "unknown provenance",
+      "parents": null,
+      "Full": "retained",
+      "G1": "retained",
+      "G2": "retained",
+      "V2": "retained"
+    },
+    {
+      "field": "digital_behavior",
+      "provenance": "unknown provenance",
+      "parents": null,
+      "Full": "retained",
+      "G1": "retained",
+      "G2": "retained",
+      "V2": "retained"
+    },
+    {
+      "field": "risk_score",
+      "provenance": "CSV, generator unavailable",
+      "parents": null,
+      "Full": "noise",
+      "G1": "noise",
+      "G2": "noise",
+      "V2": "noise"
+    },
+    {
+      "field": "risk_segment",
+      "provenance": "unknown provenance",
+      "parents": null,
+      "Full": "retained",
+      "G1": "retained",
+      "G2": "retained",
+      "V2": "retained"
+    },
+    {
+      "field": "cluster_group",
+      "provenance": "unknown provenance",
+      "parents": null,
+      "Full": "retained",
+      "G1": "retained",
+      "G2": "retained",
+      "V2": "retained"
+    },
+    {
+      "field": "balance_income_ratio",
+      "provenance": "known formula",
+      "parents": "balance|monthly_ir",
+      "Full": "derived",
+      "G1": "derived",
+      "G2": "derived",
+      "V2": "derived"
+    },
+    {
+      "field": "customer_value_score",
+      "provenance": "known formula",
+      "parents": "engagement_score|credit_sco|tenure_ye",
+      "Full": "derived",
+      "G1": "derived",
+      "G2": "derived",
+      "V2": "derived"
+    },
+    {
+      "field": "risk_credit_ratio",
+      "provenance": "known formula",
+      "parents": "risk_score|credit_sco",
+      "Full": "derived",
+      "G1": "derived",
+      "G2": "derived",
+      "V2": "derived"
+    },
+    {
+      "field": "origin_province",
+      "provenance": "policy",
+      "parents": null,
+      "Full": "absent",
+      "G1": "absent",
+      "G2": "absent",
+      "V2": "absent"
+    },
+    {
+      "field": "exit",
+      "provenance": "policy",
+      "parents": null,
+      "Full": "absent",
+      "G1": "absent",
+      "G2": "absent",
+      "V2": "absent"
+    },
+    {
+      "field": "id",
+      "provenance": "policy",
+      "parents": null,
+      "Full": "absent",
+      "G1": "absent",
+      "G2": "absent",
+      "V2": "absent"
+    },
+    {
+      "field": "identifier_digest",
+      "provenance": "policy",
+      "parents": null,
+      "Full": "absent",
+      "G1": "absent",
+      "G2": "absent",
+      "V2": "absent"
+    },
+    {
+      "field": "token_mapping",
+      "provenance": "policy",
+      "parents": null,
+      "Full": "absent",
+      "G1": "absent",
+      "G2": "absent",
+      "V2": "absent"
+    }
+  ],
+  "controlled": [
+    {
+      "field": "credit_sco",
+      "sources": "credit_sco",
+      "transform": "Gaussian 0.01",
+      "provenance": "CSV source",
+      "controlled_18": true,
+      "V2_20": true
+    },
+    {
+      "field": "balance",
+      "sources": "balance",
+      "transform": "Gaussian 0.01",
+      "provenance": "CSV source",
+      "controlled_18": false,
+      "V2_20": true
+    },
+    {
+      "field": "monthly_ir",
+      "sources": "monthly_ir",
+      "transform": "Gaussian 0.01",
+      "provenance": "CSV source",
+      "controlled_18": true,
+      "V2_20": true
+    },
+    {
+      "field": "tenure_ye",
+      "sources": "tenure_ye",
+      "transform": "unchanged",
+      "provenance": "CSV source",
+      "controlled_18": true,
+      "V2_20": true
+    },
+    {
+      "field": "nums_card",
+      "sources": "nums_card",
+      "transform": "unchanged",
+      "provenance": "CSV source",
+      "controlled_18": true,
+      "V2_20": true
+    },
+    {
+      "field": "nums_service",
+      "sources": "nums_service",
+      "transform": "unchanged",
+      "provenance": "CSV source",
+      "controlled_18": true,
+      "V2_20": true
+    },
+    {
+      "field": "active_member",
+      "sources": "active_member",
+      "transform": "unchanged",
+      "provenance": "CSV source",
+      "controlled_18": true,
+      "V2_20": true
+    },
+    {
+      "field": "last_active_date",
+      "sources": "last_active_date",
+      "transform": "epoch_days",
+      "provenance": "CSV source",
+      "controlled_18": true,
+      "V2_20": true
+    },
+    {
+      "field": "last_transaction_month",
+      "sources": "last_transaction_month",
+      "transform": "unchanged",
+      "provenance": "CSV source",
+      "controlled_18": true,
+      "V2_20": true
+    },
+    {
+      "field": "created_date",
+      "sources": "created_date",
+      "transform": "epoch_days",
+      "provenance": "CSV source",
+      "controlled_18": true,
+      "V2_20": true
+    },
+    {
+      "field": "customer_segment",
+      "sources": "customer_segment",
+      "transform": "unchanged",
+      "provenance": "unknown",
+      "controlled_18": true,
+      "V2_20": true
+    },
+    {
+      "field": "engagement_score",
+      "sources": "engagement_score",
+      "transform": "unchanged",
+      "provenance": "unknown",
+      "controlled_18": true,
+      "V2_20": true
+    },
+    {
+      "field": "loyalty_level",
+      "sources": "loyalty_level",
+      "transform": "unchanged",
+      "provenance": "unknown",
+      "controlled_18": true,
+      "V2_20": true
+    },
+    {
+      "field": "digital_behavior",
+      "sources": "digital_behavior",
+      "transform": "unchanged",
+      "provenance": "unknown",
+      "controlled_18": true,
+      "V2_20": true
+    },
+    {
+      "field": "risk_score",
+      "sources": "risk_score",
+      "transform": "Gaussian 0.01",
+      "provenance": "CSV source",
+      "controlled_18": true,
+      "V2_20": true
+    },
+    {
+      "field": "risk_segment",
+      "sources": "risk_segment",
+      "transform": "unchanged",
+      "provenance": "unknown",
+      "controlled_18": true,
+      "V2_20": true
+    },
+    {
+      "field": "cluster_group",
+      "sources": "cluster_group",
+      "transform": "unchanged",
+      "provenance": "unknown",
+      "controlled_18": true,
+      "V2_20": true
+    },
+    {
+      "field": "balance_income_ratio",
+      "sources": "balance|monthly_ir",
+      "transform": "derived",
+      "provenance": "known computation",
+      "controlled_18": false,
+      "V2_20": true
+    },
+    {
+      "field": "customer_value_score",
+      "sources": "engagement_score|credit_sco|tenure_ye",
+      "transform": "derived",
+      "provenance": "known computation",
+      "controlled_18": true,
+      "V2_20": true
+    },
+    {
+      "field": "risk_credit_ratio",
+      "sources": "risk_score|credit_sco",
+      "transform": "derived",
+      "provenance": "known computation",
+      "controlled_18": true,
+      "V2_20": true
+    }
+  ]
+}

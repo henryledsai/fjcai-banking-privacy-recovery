@@ -1,0 +1,30 @@
+{
+  "data": "a5f4fed25cef97024b257c79be72651bc16fada2df1a395b8a4a8b0ba889db40",
+  "splits": "000ca964e1e954f36765e8e9670fe5832aa61ddcb3e14b4a30eeb6111ba22ca3",
+  "fields": [
+    "full_name",
+    "credit_sco",
+    "occupation",
+    "balance",
+    "monthly_ir",
+    "address",
+    "tenure_ye",
+    "married",
+    "nums_card",
+    "nums_service",
+    "active_member",
+    "last_active_date",
+    "last_transaction_month",
+    "created_date",
+    "balance_income_ratio"
+  ],
+  "python": "3.12.16",
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "protocol": "58b411c1d10ec9ba457fdd977a7bf34d0bc7ed245621ba853fb04510a16c46e6",
+  "evaluation": "121616002a5aaefdb474149c9596496c73302be0dad06c944ac0899baa7a9c7b",
+  "script": "5f0f1db125ba07aaed0df662b3886d5832e5ea3f69f5652dd98ebf1ebfebb794",
+  "status": "complete",
+  "test_scored": false
+}

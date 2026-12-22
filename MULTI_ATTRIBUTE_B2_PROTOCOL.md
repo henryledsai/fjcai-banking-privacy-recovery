@@ -1,0 +1,18 @@
+﻿# B2 · Giao thức chính thức cho hai thuộc tính bổ sung
+
+B2 kế thừa tám mô-đun và thiết kế khám phá của [B1](MULTI_ATTRIBUTE_B1_AUDIT.md) và [B1.1](MULTI_ATTRIBUTE_B1_1_PROTOCOL.md). Đã xem validation và chọn mốc 50 sau khi xem phân phối tuổi. Đây là đánh giá chính thức trong đồ án, có giới hạn xác nhận độc lập. Chỉ LR và HGB. Không chạy Transformer hay dùng embedding.
+
+## Khóa dữ liệu và chính sách
+
+- SHA-256 CSV tổng hợp 80.000 × 26 là `a5f4fed25cef97024b257c79be72651bc16fada2df1a395b8a4a8b0ba889db40`. [Phân hoạch](runs/final_reconstruction/split_indices.csv) có SHA-256 `65ad70554acf6d4cc88ffc970debf62f47c09ffc3f3b1abf10c12931835db2ab`. Kế thừa phân tầng địa lý × churn, seed 42/43/44, 48.000 train, 16.000 validation và 16.000 test. Không chia lại. Giữ thứ tự ghép theo chỉ số CSV.
+- Hai nhãn riêng gender_female (female = 1, male = 0) và age_ge50 (tuổi ≥ 50 = 1, còn lại 0). Đối thủ biết chính sách và có dữ liệu train, validation gắn nhãn. Chỉ nhận đặc trưng phát hành khi suy luận. Không cung cấp bảng ánh xạ, chỉ số dòng hay nhãn làm đặc trưng.
+- Nạp đúng [14 trường](runs/multi_attribute_b1_1/selected_features.csv) theo thứ tự và [nguồn B1.1](runs/multi_attribute_b1_1/feature_lineage.csv). Ẩn cả hai nhãn và full_name trước release_features. Loại khóa, digest, origin_province, exit và mọi trường ngoài danh sách. Raw giữ address. Full dùng token nhất quán 128 bit theo cột cho address, băm SHA-256 có tiền tố cột rồi loại khóa, nhiễu nhân Gaussian σ=0,01 theo seed và vị trí cũ của balance, monthly_ir, credit_sco, risk_score. Không dùng risk_score để học. Giữ phép đổi ngày và tỷ số balance/(monthly_ir+1) sau biến đổi. Không đo tác dụng token hóa tên.
+- Kiểm tra sáu ma trận với B1.1 và thay riêng nhãn. Tách bằng chứng proxy tên B1 khỏi ROC-AUC B2.
+
+## Fit, khóa và chấm
+
+1. Lưu cấu hình trước fit. B1.1 không lưu pipeline đã fit nên fit lại 24 tổ hợp bằng evaluation.make_model, một luồng. Fit trung vị và StandardScaler cho số, mode cho danh mục trên train. Cả hai encoder đặt min_frequency=20, max_categories=128. LR dùng one-hot với infrequent_if_exist, L2 mặc định, C=1, LBFGS, tối đa 1.000 vòng. HGB dùng ordinal với giá trị lạ thành NaN, danh mục gốc, 150 vòng, learning rate 0,08, 15 lá, L2=1, không dừng sớm. random_state theo seed. Dừng khi cảnh báo không hội tụ.
+2. Dùng xác suất lớp 1. Chọn ngưỡng theo balanced accuracy cao nhất trên toàn bộ ngưỡng ROC validation và 0,5. Hòa theo np.isclose (rtol=1e−5, atol=1e−8), ưu tiên gần 0,5 rồi nhỏ hơn. Dương khi p ≥ ngưỡng. Đối chiếu AUC và ngưỡng theo khóa với B1.1. Lưu xác suất validation, 24 pipeline, ngưỡng, mã nguồn, môi trường, hash và thời điểm UTC trong hồ sơ khóa. Chỉ khi đủ và kiểm tra xong mới chấm test.
+3. Không điều chỉnh theo test. Báo ROC-AUC chính, AP, PR-AUC hình thang, accuracy, precision, recall, F1, balanced accuracy, TN/FP/FN/TP, Brier, log loss, tỷ lệ dự đoán dương, SD xác suất (ddof=0), số xác suất phân biệt. Đối chứng chung mỗi nhãn và seed gồm xác suất hằng bằng tỷ lệ train, luôn dương và lớp đa số train (hòa chọn dương), ngưỡng 0,5. Dùng quy ước precision=0 khi không dự đoán dương. Điểm xác suất 0/1 của quy tắc cứng chỉ mang tính minh họa.
+4. Dùng evaluation.paired_auc_interval trên từng cặp mô hình, nhãn và seed. Hiệu Full − Raw, 200 lần lấy mẫu có hoàn lại theo lớp cùng chỉ số trong cặp, NumPy default_rng(SeedSequence([seed,3])), phân vị 2,5% và 97,5%. Tổng hợp trung bình và SD mẫu (ddof=1) theo ba seed, không gộp dự đoán hoặc trung bình cận CI. Khoảng có điều kiện trên mô hình đã fit, chưa hiệu chỉnh nhiều so sánh. Không kết luận tương đương khi chứa 0.
+5. Tính lại ngưỡng, chỉ số và 12 CI từ xác suất lưu, kiểm tra khóa, xác suất, nhãn, thứ tự và SHA-256. Ghi rõ sai lệch nếu có. Không chọn lại mô hình theo kết quả.
